@@ -1,6 +1,8 @@
 # RESULTS — geomagnetic GTE (geometric trust engine)
 
-Generated: `2026-12-07T19:31:55.952017+00:00` by `scripts/publish_results.py`.
+Rendered by `scripts/publish_results.py`. The file is deterministic: the git commit
+history records when each result set was published, so no timestamp is embedded here
+(otherwise every run would diff and force a commit).
 
 ## Locked-holdout evaluation (train-only tuning, SHA-256-locked holdouts)
 

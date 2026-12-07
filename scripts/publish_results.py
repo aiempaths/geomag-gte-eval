@@ -101,11 +101,12 @@ def fmt(value, digits=3):
 
 
 def render_results_md():
-    now = datetime.now(timezone.utc).isoformat()
     lines = [
         "# RESULTS — geomagnetic GTE (geometric trust engine)",
         "",
-        f"Generated: `{now}` by `scripts/publish_results.py`.",
+        "Rendered by `scripts/publish_results.py`. The file is deterministic: the git commit",
+        "history records when each result set was published, so no timestamp is embedded here",
+        "(otherwise every run would diff and force a commit).",
         "",
         "## Locked-holdout evaluation (train-only tuning, SHA-256-locked holdouts)",
         "",

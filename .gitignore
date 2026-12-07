@@ -6,6 +6,7 @@ __pycache__/
 *.log
 *.log.*
 *.pid
+*.lock
 probe_history.json
 probe_histories/
 
