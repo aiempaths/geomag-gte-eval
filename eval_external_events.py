@@ -188,13 +188,39 @@ def llm_baseline(window, model, unit, key):
 
 
 def ensure_gte_history(source, rows, label_op, label_threshold, per_side=40):
+    """Pick the reference library for /gte/score.
+
+    Prefer the locked holdout's TRAIN split when the source has one: that is exactly
+    the history the per-source router config was tuned on, so the external eval and
+    the tuning are apples-to-apples. The holdout split is never read here.
+    Fallback for sources without a holdout: the live GTE history file if it has both
+    labels, else a domain-rule seed written to the live file.
+    """
+    holdout_path = BASE / "holdouts" / f"{source}_holdout.json"
+    if holdout_path.exists():
+        payload = json.loads(holdout_path.read_text(encoding="utf-8"))
+        history = []
+        for item in payload.get("train") or []:
+            sensors = item.get("sensors") or {}
+            if len(sensors) == 1:  # remap tag to the source name so fingerprints match
+                sensors = {source: next(iter(sensors.values()))}
+            if not sensors or item.get("outcome_label") is None:
+                continue
+            history.append({
+                "window_id": str(item.get("window_id")),
+                "outcome_label": str(item.get("outcome_label")),
+                "sensors": sensors,
+                "_ts": [item.get("timestamp_start"), item.get("timestamp_end")],
+            })
+        return history, f"holdout_train:{holdout_path.name}"
+
     hist_path = STATE / f"{source}_gte_history.json"
     history = []
     if hist_path.exists():
         history = json.loads(hist_path.read_text(encoding="utf-8")).get("history", [])
     labels = {str(item.get("outcome_label")) for item in history}
     if labels >= {"normal", "anomaly"} and len(history) >= 20:
-        return history, False
+        return history, "live_file"
     pos = [r for r in rows if label_of(r, label_op, label_threshold) == 1]
     neg = [r for r in rows if label_of(r, label_op, label_threshold) == 0]
     rng = random.Random(7)
@@ -208,7 +234,82 @@ def ensure_gte_history(source, rows, label_op, label_threshold, per_side=40):
     STATE.mkdir(parents=True, exist_ok=True)
     hist_path.write_text(json.dumps({"source": source, "seeded_from": "domain_label_rule",
                                      "history": history + seed}, indent=1), encoding="utf-8")
-    return history + seed, True
+    return history + seed, "domain_seed"
+
+
+def _window_vec(item_or_row, source):
+    sensors = item_or_row.get("sensors") or {}
+    if source in sensors:
+        return tuple(round(float(v), 6) for v in sensors[source])
+    if len(sensors) == 1:  # holdout files use the raw tag (dst/estimated_kp), not the source name
+        return tuple(round(float(v), 6) for v in next(iter(sensors.values())))
+    vec = item_or_row.get("window")
+    if vec is not None:
+        return tuple(round(float(v), 6) for v in vec)
+    return None
+
+
+def check_holdout_integrity(source):
+    """The locked holdout's train and holdout splits must be disjoint (by id and content)."""
+    path = BASE / "holdouts" / f"{source}_holdout.json"
+    if not path.exists():
+        return None
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    train = payload.get("train") or []
+    holdout = payload.get("holdout") or []
+    train_ids = {str(i.get("window_id")) for i in train}
+    holdout_ids = {str(i.get("window_id")) for i in holdout}
+    train_vecs = {_window_vec(i, source) for i in train}
+    content_overlap = sum(1 for i in holdout if _window_vec(i, source) in train_vecs)
+    return {
+        "train": len(train),
+        "holdout": len(holdout),
+        "id_overlap": len(train_ids & holdout_ids),
+        "content_overlap": content_overlap,
+    }
+
+
+def _row_time_iso(t):
+    """Normalize ISO '2026-10-09T14:46:41' or file-stem 'geomag_dst_20261009_144641' to ISO."""
+    s = str(t)
+    m = re.match(r"(\d{4})(\d{2})(\d{2})_(\d{2})(\d{2})(\d{2})", s)
+    if m:
+        return f"{m.group(1)}-{m.group(2)}-{m.group(3)}T{m.group(4)}:{m.group(5)}:{m.group(6)}"
+    return s
+
+
+def check_reference_overlap(source, rows, history):
+    """Leakage check between the reference library and the external test windows:
+    exact (identical window), contained (a reference window fully inside a test
+    window), and time_overlap (test row time inside a reference window's range)."""
+    ref_vecs = {}
+    for item in history:
+        vec = _window_vec(item, source)
+        if vec is not None:
+            ref_vecs[vec] = item
+    ref_blobs = {"\x00".join(str(x) for x in vec): vec for vec in ref_vecs}
+    exact = contained = 0
+    for r in rows:
+        vec = _window_vec(r, source)
+        if vec is None:
+            continue
+        if vec in ref_vecs:
+            exact += 1
+            continue
+        blob = "\x00".join(str(x) for x in vec)
+        for rb, rv in ref_blobs.items():
+            if len(rv) < len(vec) and rb in blob:
+                contained += 1
+                break
+    ref_ranges = [it.get("_ts") for it in history if it.get("_ts") and it["_ts"][0] and it["_ts"][1]]
+    time_overlap = 0
+    for r in rows:
+        t = _row_time_iso(r.get("time"))
+        for start, end in ref_ranges:
+            if start <= t <= end:
+                time_overlap += 1
+                break
+    return exact, contained, time_overlap
 
 
 def main(argv=None):
@@ -269,8 +370,15 @@ def main(argv=None):
         quiet = quiet[: args.max_quiet]
     rows = storms + quiet
 
-    history, seeded = ensure_gte_history(args.source, rows, op, thr)
-    print(f"[eval] gte history={len(history)} windows" + (" (just seeded from domain labels)" if seeded else ""))
+    history, origin = ensure_gte_history(args.source, rows, op, thr)
+    print(f"[eval] gte history={len(history)} windows (reference: {origin})")
+    integ = check_holdout_integrity(args.source)
+    if integ:
+        print(f"[leak] holdout {args.source}: train={integ['train']} holdout={integ['holdout']} "
+              f"id_overlap={integ['id_overlap']} content_overlap={integ['content_overlap']}")
+    exact, contained, t_overlap = check_reference_overlap(args.source, rows, history)
+    print(f"[leak] reference vs test windows: exact={exact} contained={contained} "
+          f"time_overlap={t_overlap}/{len(rows)}")
 
     for r in rows:
         w = r["window"]
