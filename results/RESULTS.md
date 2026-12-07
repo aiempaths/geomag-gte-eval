@@ -1,6 +1,6 @@
 # RESULTS — geomagnetic GTE (geometric trust engine)
 
-Generated: `2026-12-07T18:58:11.843236+00:00` by `scripts/publish_results.py`.
+Generated: `2026-12-07T19:31:55.952017+00:00` by `scripts/publish_results.py`.
 
 ## Locked-holdout evaluation (train-only tuning, SHA-256-locked holdouts)
 
