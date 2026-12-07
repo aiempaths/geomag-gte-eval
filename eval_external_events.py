@@ -43,7 +43,7 @@ LLM_MODEL = os.getenv("LLM_MODEL_TARGET", "mistral:latest")
 LLM_RETRIES = max(0, int(os.getenv("LLM_RETRIES", "2")))
 LLM_RETRY_BACKOFF_S = float(os.getenv("LLM_RETRY_BACKOFF_S", "1.0"))
 LLM_TIMEOUT_S = float(os.getenv("LLM_TIMEOUT_S", "60"))
-LLM_MAX_TOKENS = max(1, int(os.getenv("LLM_MAX_TOKENS", "6")))
+LLM_MAX_TOKENS = max(1, int(os.getenv("LLM_MAX_TOKENS", "16")))
 ROUTER_CONFIG = BASE / "holdouts" / "geomag_dst_router_config.json"
 
 SOURCE_DEFAULTS = {
@@ -174,9 +174,12 @@ def llm_baseline(window, model, unit, key):
                 payload = resp.json()
             choice = (payload.get("choices") or [{}])[0]
             content = (choice.get("message") or {}).get("content") or ""
-            print(f"[llm] req_sha256={fingerprint[:16]} finish_reason={choice.get('finish_reason')} attempt={attempt}")
             answer = content.strip().lower()
-            return (1 if answer.startswith("yes") else 0), content
+            # robust parse: leading yes/no wins; otherwise first whole-word yes/no anywhere
+            match = re.match(r"(yes|no)\b", answer) or re.search(r"\b(yes|no)\b", answer)
+            pred = 1 if (match and match.group(1) == "yes") else 0
+            meta = {"finish_reason": choice.get("finish_reason"), "request_sha256": fingerprint, "attempts": attempt}
+            return pred, content, meta
         except Exception as err:
             last_error = err
             if attempt <= LLM_RETRIES:
@@ -286,9 +289,11 @@ def main(argv=None):
         n_quiet = min(len(quiet), args.llm_sample - n_storm)
         sample = storms[:n_storm] + rng.sample(quiet, n_quiet)
         for i, r in enumerate(sample, 1):
-            pred, raw = llm_baseline(r["window"], LLM_MODEL, cfg["unit"], key)
+            pred, raw, meta = llm_baseline(r["window"], LLM_MODEL, cfg["unit"], key)
             r["llm_alert"] = pred
             r["llm_raw"] = raw
+            r["llm_finish_reason"] = meta["finish_reason"]
+            r["llm_request_sha256"] = meta["request_sha256"]
             if i % 10 == 0:
                 print(f"[llm] {i}/{len(sample)}")
         print(f"[llm] raw-prompt baseline done on {len(sample)} windows")

@@ -15,9 +15,9 @@ history records when each result set was published, so no timestamp is embedded 
 
 | source | windows (events) | label rule | pipeline F1 (P/R, AUC) | threshold F1 | raw LLM F1 |
 |---|---|---|---|---|---|
-| geomag_dst | 300 (180) | SWPC storm criterion: min(Dst) <= -50 nT (G1+) (op=min_le, threshold=-50.0) | **0.787** (0.703/0.894, AUC 0.581; tp 161 fp 68 fn 19) | 0.000 | 1.000 |
-| geomag_kp | 128 (8) | SWPC storm criterion: max estimated Kp >= 5 (G1+) (op=max_ge, threshold=5.0) | **0.933** (1.000/0.875, AUC 1.000; tp 7 fp 0 fn 1) | 0.000 | 0.356 |
-| ndbc | 44 (2) | storm seas: max significant wave height >= 5.0 m on the buoy (op=max_ge, threshold=5.0) | **0.667** (1.000/0.500, AUC 1.000; tp 1 fp 0 fn 1) | 0.000 | 0.400 |
+| geomag_dst | 300 (180) | SWPC storm criterion: min(Dst) <= -50 nT (G1+) (op=min_le, threshold=-50.0) | **0.922** (1.000/0.856, AUC 0.994; tp 154 fp 0 fn 26) | 0.000 | 1.000 |
+| geomag_kp | 128 (8) | SWPC storm criterion: max estimated Kp >= 5 (G1+) (op=max_ge, threshold=5.0) | **0.350** (0.219/0.875, AUC 0.911; tp 7 fp 25 fn 1) | 0.000 | 0.254 |
+| ndbc | 44 (2) | storm seas: max significant wave height >= 5.0 m on the buoy (op=max_ge, threshold=5.0) | **0.667** (1.000/0.500, AUC 1.000; tp 1 fp 0 fn 1) | 0.000 | 0.333 |
 
 ## Caveats
 

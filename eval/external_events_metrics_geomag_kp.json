@@ -11,12 +11,12 @@
  "results": [
   {
    "method": "pipeline_gte_rule",
-   "precision": 1.0,
+   "precision": 0.2188,
    "recall": 0.875,
-   "f1": 0.9333,
-   "roc_auc": 1.0,
+   "f1": 0.35,
+   "roc_auc": 0.9115,
    "tp": 7,
-   "fp": 0,
+   "fp": 25,
    "fn": 1
   },
   {
@@ -31,16 +31,16 @@
   },
   {
    "method": "raw_llm_prompt",
-   "precision": 0.2162,
+   "precision": 0.1455,
    "recall": 1.0,
-   "f1": 0.3556,
+   "f1": 0.254,
    "roc_auc": null,
    "tp": 8,
-   "fp": 29,
+   "fp": 47,
    "fn": 0
   }
  ],
- "plain_english_summary": "Source geomag_kp (estimated_kp, Kp): tested 128 windows (8 real events by 'SWPC storm criterion: max estimated Kp >= 5 (G1+)', 120 quiet). pipeline_gte_rule: F1 0.933 (P 1.000, R 0.875), AUC 1.0 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.8625 | raw_llm_prompt: F1 0.356 (P 0.216, R 1.000).",
+ "plain_english_summary": "Source geomag_kp (estimated_kp, Kp): tested 128 windows (8 real events by 'SWPC storm criterion: max estimated Kp >= 5 (G1+)', 120 quiet). pipeline_gte_rule: F1 0.350 (P 0.219, R 0.875), AUC 0.9115 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.8625 | raw_llm_prompt: F1 0.254 (P 0.145, R 1.000).",
  "rows": [
   {
    "time": "2026-10-10T15:58:00",
@@ -48,12 +48,14 @@
    "max": 5.33,
    "label": 1,
    "engine_anomaly": 0.2783,
-   "gte_anomaly_score": 0.83014222755501,
-   "gte_closeness_anomaly": 2.547961586166987,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.3344758627877686,
+   "gte_closeness_anomaly": 1.892681628206385,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "99c22b88ea47a2514c0f85c9ea028ecb6c72d35d01a141619cf92d4027a55cfc"
   },
   {
    "time": "2026-10-10T17:11:00",
@@ -61,12 +63,14 @@
    "max": 5.33,
    "label": 1,
    "engine_anomaly": 0.3216,
-   "gte_anomaly_score": 1.1532697731341341,
-   "gte_closeness_anomaly": 2.4410118706065598,
+   "gte_anomaly_score": 1.3842630645974874,
+   "gte_closeness_anomaly": 2.512480213323971,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "8e03c808f820bbd75976abc0ed16204c95c4c17579977d5fe34a72c795201c61"
   },
   {
    "time": "2026-10-10T18:43:00",
@@ -74,12 +78,14 @@
    "max": 7.33,
    "label": 1,
    "engine_anomaly": 0.5133,
-   "gte_anomaly_score": 1.4368518011143472,
-   "gte_closeness_anomaly": 3.4488717010579615,
+   "gte_anomaly_score": 1.1438113739579765,
+   "gte_closeness_anomaly": 4.5345836493052305,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, the given sequence of"
+   "llm_raw": " Yes, the given sequence of estimated_kp readings shows a significant fluct",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "3d2fb9860989f24954b15995b49096d9cd89eaf9d83d15d0638efdc161aed9f7"
   },
   {
    "time": "2026-10-10T20:17:00",
@@ -87,12 +93,14 @@
    "max": 7.33,
    "label": 1,
    "engine_anomaly": 0.6315,
-   "gte_anomaly_score": 1.3709533992495448,
-   "gte_closeness_anomaly": 4.429935790145595,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.9442163482293118,
+   "gte_closeness_anomaly": 5.6893072310972865,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this sequence of estimated"
+   "llm_raw": " Yes, this sequence of estimated_kp readings does contain an extreme event",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "32d1ec03dde0826b8469269241232d5b2a32a5158dcba1dab2855893c87fcf7f"
   },
   {
    "time": "2026-10-10T21:28:00",
@@ -100,12 +108,14 @@
    "max": 7.0,
    "label": 1,
    "engine_anomaly": 0.3479,
-   "gte_anomaly_score": 1.3763371336998156,
-   "gte_closeness_anomaly": 3.167146891078435,
+   "gte_anomaly_score": 1.3440436504977513,
+   "gte_closeness_anomaly": 3.1328136019369155,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "47b11a4af7e3d61997f64cccfd96c9b67360102157716cec5a2f1191aa353083"
   },
   {
    "time": "2026-10-10T23:01:00",
@@ -113,12 +123,14 @@
    "max": 7.0,
    "label": 1,
    "engine_anomaly": 0.3676,
-   "gte_anomaly_score": 1.332790197400612,
-   "gte_closeness_anomaly": 2.4121882234419747,
+   "gte_anomaly_score": 1.4190800226890983,
+   "gte_closeness_anomaly": 2.7002110414286986,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "125c88e0c3ca8bf3146816c6e44ecf2c17ad552115439436585af7606aab5dd7"
   },
   {
    "time": "2026-10-11T00:35:00",
@@ -126,12 +138,14 @@
    "max": 6.0,
    "label": 1,
    "engine_anomaly": 0.5237,
-   "gte_anomaly_score": 1.2270343955798706,
-   "gte_closeness_anomaly": 3.341263255985717,
+   "gte_anomaly_score": 1.2118735808869456,
+   "gte_closeness_anomaly": 3.7850127892874665,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "c634566f4b51a0b887ba4809dea7e33a848a33a1b4de09695e9b17cdfa480650"
   },
   {
    "time": "2026-10-11T01:47:00",
@@ -139,12 +153,14 @@
    "max": 6.0,
    "label": 1,
    "engine_anomaly": 0.364,
-   "gte_anomaly_score": 1.189571861903152,
-   "gte_closeness_anomaly": 2.4642205825596415,
+   "gte_anomaly_score": 1.337071341390035,
+   "gte_closeness_anomaly": 2.5040849292779646,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this sequence of estimated"
+   "llm_raw": " Yes, this sequence of estimated_kp readings does contain an extreme event",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "41abfb65d5f6aa034f644cf9e7719691e54973ea471aa8e82abe36d2bbfa9963"
   },
   {
    "time": "2026-09-23T19:29:00",
@@ -152,8 +168,8 @@
    "max": 1.33,
    "label": 0,
    "engine_anomaly": 0.319,
-   "gte_anomaly_score": 0.3987697380539608,
-   "gte_closeness_anomaly": 5.246846897405629,
+   "gte_anomaly_score": 0.49222179529576293,
+   "gte_closeness_anomaly": 3.1822484742228774,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -163,8 +179,8 @@
    "max": 1.67,
    "label": 0,
    "engine_anomaly": 0.2902,
-   "gte_anomaly_score": 0.24320924649708103,
-   "gte_closeness_anomaly": 5.115278563742263,
+   "gte_anomaly_score": 0.36088328288769866,
+   "gte_closeness_anomaly": 2.435598290228449,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -174,8 +190,8 @@
    "max": 1.67,
    "label": 0,
    "engine_anomaly": 0.2445,
-   "gte_anomaly_score": 0.1753141649723035,
-   "gte_closeness_anomaly": 4.949864798928576,
+   "gte_anomaly_score": 0.4052771265601338,
+   "gte_closeness_anomaly": 2.2816057180735445,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -185,8 +201,8 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.2483,
-   "gte_anomaly_score": 0.35135301477873465,
-   "gte_closeness_anomaly": 4.641261540881397,
+   "gte_anomaly_score": 0.5614708791813638,
+   "gte_closeness_anomaly": 2.4885743773699494,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -196,12 +212,14 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.3702,
-   "gte_anomaly_score": 0.5691034122085584,
-   "gte_closeness_anomaly": 4.6551323790193635,
+   "gte_anomaly_score": 0.8414254725095608,
+   "gte_closeness_anomaly": 2.7359323709773165,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, the sequence of estimated"
+   "llm_raw": " Yes, the sequence of estimated_kp readings shows a significant fluctuation",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "0a5c65447ddbb3d7e081f14e245ed5320401aea846b397d9249de9d3ca24ab06"
   },
   {
    "time": "2026-09-24T02:32:00",
@@ -209,10 +227,14 @@
    "max": 3.0,
    "label": 0,
    "engine_anomaly": 0.3687,
-   "gte_anomaly_score": 0.25099162349324744,
-   "gte_closeness_anomaly": 3.6717010555725755,
-   "pipeline_alert": 0,
-   "threshold_alert": 0
+   "gte_anomaly_score": 1.0518051819928198,
+   "gte_closeness_anomaly": 1.5131748910211753,
+   "pipeline_alert": 1,
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "8cb8aceeea06da2f10e267daec05e1013c12ca1dbb5d896979d3adcf5177e792"
   },
   {
    "time": "2026-09-24T04:07:00",
@@ -220,12 +242,14 @@
    "max": 3.0,
    "label": 0,
    "engine_anomaly": 0.2414,
-   "gte_anomaly_score": 0.4656758803689919,
-   "gte_closeness_anomaly": 5.247758000072542,
+   "gte_anomaly_score": 0.43185867752037455,
+   "gte_closeness_anomaly": 2.3848996576657493,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "e4a940b1e43e9590a53fd4c27546e2f1d5820a947f0ef05ca790d4c2c405a04d"
   },
   {
    "time": "2026-09-24T14:21:00",
@@ -233,12 +257,14 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.1949,
-   "gte_anomaly_score": 0.5060899077732786,
-   "gte_closeness_anomaly": 4.608129158751693,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.2694123557987882,
+   "gte_closeness_anomaly": 1.2534529447119716,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this is an extreme"
+   "llm_raw": " Yes, this is an extreme event for estimated_kp as there are several",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "08cc6b36d64fe5a8920d87318c535767df65fa4cf73588e7da2396dd9aea4b84"
   },
   {
    "time": "2026-09-24T15:53:00",
@@ -246,12 +272,14 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.2404,
-   "gte_anomaly_score": 0.3697587777214408,
-   "gte_closeness_anomaly": 3.3496425680086666,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.3563693720609542,
+   "gte_closeness_anomaly": 1.1100742518358457,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "9c6749ae1ea9b50580f345d49c155ea5e31f62974c2138a7581e9aa1672df7ac"
   },
   {
    "time": "2026-09-24T17:23:00",
@@ -259,12 +287,14 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.3376,
-   "gte_anomaly_score": 0.3406652682263855,
-   "gte_closeness_anomaly": 3.5534365377327033,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.3041095976280115,
+   "gte_closeness_anomaly": 1.3240799887271784,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this is an extreme"
+   "llm_raw": " Yes, this is an extreme event for estimated_kp as it shows a",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "7e4781b73863e17838c71da1cb1f6ef8d4f44a115b9ec91185fbc473834e6706"
   },
   {
    "time": "2026-09-24T18:38:00",
@@ -272,9 +302,9 @@
    "max": 3.0,
    "label": 0,
    "engine_anomaly": 0.2769,
-   "gte_anomaly_score": 0.4711887644045466,
-   "gte_closeness_anomaly": 3.6147453898467843,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.0631393092849981,
+   "gte_closeness_anomaly": 1.5634263686905168,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -283,12 +313,14 @@
    "max": 3.0,
    "label": 0,
    "engine_anomaly": 0.2543,
-   "gte_anomaly_score": 0.22395929055361094,
-   "gte_closeness_anomaly": 4.303109528525747,
+   "gte_anomaly_score": 0.5862670350611617,
+   "gte_closeness_anomaly": 1.6200510378507786,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this sequence of estimated_kp read",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "bdeaab1edd474e886eb6162e00781af1dce46b18a178624eea6611c5866ddf74"
   },
   {
    "time": "2026-09-24T21:45:00",
@@ -296,12 +328,14 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.3256,
-   "gte_anomaly_score": 0.2535028783314058,
-   "gte_closeness_anomaly": 4.1145499430490355,
+   "gte_anomaly_score": 0.6481973571975388,
+   "gte_closeness_anomaly": 1.7726672722872763,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 0,
-   "llm_raw": "no, this is not an"
+   "llm_raw": " No, this is not an extreme event for estimated_kp as there are",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "abff05e50b76879a48a74f462b27a730d75b188614e5360e932fe1d307106a60"
   },
   {
    "time": "2026-09-24T22:59:00",
@@ -309,10 +343,14 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.3262,
-   "gte_anomaly_score": 0.21606104333394527,
-   "gte_closeness_anomaly": 4.1796932870280985,
+   "gte_anomaly_score": 0.6266241890628812,
+   "gte_closeness_anomaly": 1.7300270234752766,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes, this could be considered an extreme event for estimated_kp as there",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "8348d710e5ca667f0955bdc5d5ff21c4088ba3bbb8cb23b765a8e7f8233650ac"
   },
   {
    "time": "2026-09-25T00:32:00",
@@ -320,8 +358,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.2594,
-   "gte_anomaly_score": 0.2955068392722806,
-   "gte_closeness_anomaly": 4.761347045739778,
+   "gte_anomaly_score": 0.36362736056206446,
+   "gte_closeness_anomaly": 2.124450843087577,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -331,12 +369,14 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.276,
-   "gte_anomaly_score": 0.2893244687678968,
-   "gte_closeness_anomaly": 4.378684357260121,
+   "gte_anomaly_score": 0.5705752484543717,
+   "gte_closeness_anomaly": 1.9029049070913195,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this sequence of estimated_kp read",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "e511c5be50e8c1c581ac4b79f60bdd34c25bb3fe16c54e8b8d92284bb9bb93a8"
   },
   {
    "time": "2026-09-25T03:17:00",
@@ -344,9 +384,9 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.333,
-   "gte_anomaly_score": 0.48691951246367904,
-   "gte_closeness_anomaly": 2.9757380491873797,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.411074502369092,
+   "gte_closeness_anomaly": 1.3461131594247406,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -355,10 +395,14 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.2629,
-   "gte_anomaly_score": 0.448628331592296,
-   "gte_closeness_anomaly": 2.868623429432951,
-   "pipeline_alert": 0,
-   "threshold_alert": 0
+   "gte_anomaly_score": 1.204193651156193,
+   "gte_closeness_anomaly": 1.8117195142212423,
+   "pipeline_alert": 1,
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "2bb93490ccd67f088708a6101490a5aadf516dfff23c82a880ca9c975ddf939e"
   },
   {
    "time": "2026-09-25T17:13:00",
@@ -366,10 +410,14 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.2272,
-   "gte_anomaly_score": 0.28245220791122033,
-   "gte_closeness_anomaly": 3.818710188324718,
+   "gte_anomaly_score": 0.8833876960488123,
+   "gte_closeness_anomaly": 1.4707238627327737,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes, this is an extreme event for estimated_kp as there is a",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "d78b60d260e35e04cb50f1df82712c5a0a0afbc8db4cc2b60560652f133e1a71"
   },
   {
    "time": "2026-09-25T18:26:00",
@@ -377,12 +425,14 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.317,
-   "gte_anomaly_score": 0.5986776152792,
-   "gte_closeness_anomaly": 4.295402047518596,
+   "gte_anomaly_score": 0.7622152630911762,
+   "gte_closeness_anomaly": 2.399968397972257,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, the given sequence of"
+   "llm_raw": " Yes, this is an extreme event for estimated_kp as it shows a",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "4aa50f0a737e47dbd8ee3d1bbb2d11fbcf410ea01ee9a2290af5f895236054b2"
   },
   {
    "time": "2026-09-25T20:00:00",
@@ -390,8 +440,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.3199,
-   "gte_anomaly_score": 0.2511714396589563,
-   "gte_closeness_anomaly": 4.17526270279845,
+   "gte_anomaly_score": 0.7105836618513774,
+   "gte_closeness_anomaly": 1.6103297163900554,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -401,8 +451,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.484,
-   "gte_anomaly_score": 0.652300802453141,
-   "gte_closeness_anomaly": 4.968794038430007,
+   "gte_anomaly_score": 0.8329989060713727,
+   "gte_closeness_anomaly": 3.889215475393763,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -412,9 +462,9 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.4304,
-   "gte_anomaly_score": 0.48988413768781724,
-   "gte_closeness_anomaly": 4.047361602647561,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.0066858815603958,
+   "gte_closeness_anomaly": 2.5180097872386353,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -423,10 +473,14 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.3164,
-   "gte_anomaly_score": 0.5530772458801113,
-   "gte_closeness_anomaly": 2.9287270542173345,
-   "pipeline_alert": 0,
-   "threshold_alert": 0
+   "gte_anomaly_score": 1.148080992002877,
+   "gte_closeness_anomaly": 2.1234175918728257,
+   "pipeline_alert": 1,
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "fa737fc09b9890bbcbdef3aba5cf329f222f74be1da84eda35496e20408128c0"
   },
   {
    "time": "2026-09-26T01:51:00",
@@ -434,10 +488,14 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.2698,
-   "gte_anomaly_score": 0.45765834205993733,
-   "gte_closeness_anomaly": 3.373426648747086,
-   "pipeline_alert": 0,
-   "threshold_alert": 0
+   "gte_anomaly_score": 1.3636387503672982,
+   "gte_closeness_anomaly": 1.0944591953589469,
+   "pipeline_alert": 1,
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes, based on the provided data, this appears to be an extreme event for",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "1add46338f157895e4c8cfb9ca2b7126ea83ce876833092091b532d4feb742cf"
   },
   {
    "time": "2026-09-26T03:03:00",
@@ -445,9 +503,9 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.3898,
-   "gte_anomaly_score": 0.37604287982841833,
-   "gte_closeness_anomaly": 3.341405663970589,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.4398990139636874,
+   "gte_closeness_anomaly": 1.4397437189958784,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -456,9 +514,9 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.2548,
-   "gte_anomaly_score": 0.4131990747673793,
-   "gte_closeness_anomaly": 3.4259498757501987,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.3519530623675773,
+   "gte_closeness_anomaly": 1.0615932282261462,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -467,12 +525,14 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.1836,
-   "gte_anomaly_score": 0.23522310821719997,
-   "gte_closeness_anomaly": 4.583724478014272,
+   "gte_anomaly_score": 0.6973400285552654,
+   "gte_closeness_anomaly": 2.071169276817022,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "61632978d5fb39857df5ace592cdcad8dce4e4f0cb3138fb181e4e45c3958401"
   },
   {
    "time": "2026-09-26T18:58:00",
@@ -480,12 +540,14 @@
    "max": 1.33,
    "label": 0,
    "engine_anomaly": 0.2088,
-   "gte_anomaly_score": 0.15804926769538147,
-   "gte_closeness_anomaly": 5.405351301013782,
+   "gte_anomaly_score": 0.31501113829372657,
+   "gte_closeness_anomaly": 2.5781512346907536,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "2ecf02b8c6210e372d8b135dd1b1929abe5df16026936abd910415bc483db94c"
   },
   {
    "time": "2026-09-26T20:31:00",
@@ -493,8 +555,8 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.3099,
-   "gte_anomaly_score": 0.240582444720884,
-   "gte_closeness_anomaly": 4.865803888205237,
+   "gte_anomaly_score": 0.40754309365254693,
+   "gte_closeness_anomaly": 2.2550214338910193,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -504,12 +566,14 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.2749,
-   "gte_anomaly_score": 0.20793322649813217,
-   "gte_closeness_anomaly": 4.448980385333801,
+   "gte_anomaly_score": 0.5268095548681975,
+   "gte_closeness_anomaly": 1.8679140726088732,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "33efa510e539cfd53dbc6bc61ac7b9b1f16ec53a708b1f021509f05c858713e8"
   },
   {
    "time": "2026-09-26T23:15:00",
@@ -517,8 +581,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.2698,
-   "gte_anomaly_score": 0.35270102431049016,
-   "gte_closeness_anomaly": 4.085031924086605,
+   "gte_anomaly_score": 0.8494988135864795,
+   "gte_closeness_anomaly": 1.6908829309995324,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -528,9 +592,9 @@
    "max": 3.67,
    "label": 0,
    "engine_anomaly": 0.2986,
-   "gte_anomaly_score": 0.4776350979064568,
-   "gte_closeness_anomaly": 3.654408803488549,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.088216776470323,
+   "gte_closeness_anomaly": 1.3751993995640592,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -539,9 +603,9 @@
    "max": 4.0,
    "label": 0,
    "engine_anomaly": 0.421,
-   "gte_anomaly_score": 0.6226944903020466,
-   "gte_closeness_anomaly": 3.111901471152413,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.4234326905253631,
+   "gte_closeness_anomaly": 1.7151545002755202,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -550,9 +614,9 @@
    "max": 4.0,
    "label": 0,
    "engine_anomaly": 0.3497,
-   "gte_anomaly_score": 0.731809314562471,
-   "gte_closeness_anomaly": 3.815885280360214,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.4077022119579456,
+   "gte_closeness_anomaly": 1.7483933592612515,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -561,9 +625,9 @@
    "max": 4.0,
    "label": 0,
    "engine_anomaly": 0.3452,
-   "gte_anomaly_score": 0.39457744508691645,
-   "gte_closeness_anomaly": 3.3755125415132725,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.4792478451610533,
+   "gte_closeness_anomaly": 1.2889787347288133,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -572,9 +636,9 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.3264,
-   "gte_anomaly_score": 0.6936674943268596,
-   "gte_closeness_anomaly": 3.8062905144423054,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.1827956097329866,
+   "gte_closeness_anomaly": 1.7405887450824704,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -583,10 +647,14 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.2178,
-   "gte_anomaly_score": 0.26909142818840553,
-   "gte_closeness_anomaly": 3.803512597102575,
+   "gte_anomaly_score": 0.943389678289233,
+   "gte_closeness_anomaly": 1.2269249310501362,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "2835b55c4f5a22d326dc8a7832059fa4b7f723aecec58fead9bd500566659179"
   },
   {
    "time": "2026-09-27T09:22:00",
@@ -594,8 +662,8 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.2917,
-   "gte_anomaly_score": 0.35715733611338063,
-   "gte_closeness_anomaly": 4.202274492600432,
+   "gte_anomaly_score": 0.6786406699308108,
+   "gte_closeness_anomaly": 2.003011688979517,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -605,10 +673,14 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.2575,
-   "gte_anomaly_score": 0.1680225161072719,
-   "gte_closeness_anomaly": 4.751868924325661,
+   "gte_anomaly_score": 0.3843518439420258,
+   "gte_closeness_anomaly": 2.0748046805860425,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "66a3228609445d55c50c1b2e11f60d24feb257d7318ac7a19d37424b1f899a02"
   },
   {
    "time": "2026-09-27T12:08:00",
@@ -616,8 +688,8 @@
    "max": 1.67,
    "label": 0,
    "engine_anomaly": 0.3414,
-   "gte_anomaly_score": 0.27565426623761313,
-   "gte_closeness_anomaly": 4.96062064994049,
+   "gte_anomaly_score": 0.43045475239665704,
+   "gte_closeness_anomaly": 2.434311531544864,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -627,12 +699,14 @@
    "max": 1.67,
    "label": 0,
    "engine_anomaly": 0.2307,
-   "gte_anomaly_score": 0.21890669586526063,
-   "gte_closeness_anomaly": 4.937419272788555,
+   "gte_anomaly_score": 0.4503495411652472,
+   "gte_closeness_anomaly": 2.2329686450007435,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes, based on the provided data, the estimated_kp readings show",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "db40dc30928a28db9fcde706fb590783a21881d0c7915bb361e38cc6a142c20b"
   },
   {
    "time": "2026-09-27T15:13:00",
@@ -640,8 +714,8 @@
    "max": 1.67,
    "label": 0,
    "engine_anomaly": 0.2133,
-   "gte_anomaly_score": 0.1732522293865415,
-   "gte_closeness_anomaly": 5.117118125535626,
+   "gte_anomaly_score": 0.3595410278194255,
+   "gte_closeness_anomaly": 2.2346702812561845,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -651,8 +725,8 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.1867,
-   "gte_anomaly_score": 0.22786281025310864,
-   "gte_closeness_anomaly": 4.957094116820608,
+   "gte_anomaly_score": 0.46305477029673797,
+   "gte_closeness_anomaly": 2.128881601186117,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -662,8 +736,8 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.1767,
-   "gte_anomaly_score": 0.23165010335135966,
-   "gte_closeness_anomaly": 5.186220174781569,
+   "gte_anomaly_score": 0.45675241655304666,
+   "gte_closeness_anomaly": 2.5032920105331637,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -673,8 +747,8 @@
    "max": 1.0,
    "label": 0,
    "engine_anomaly": 0.2246,
-   "gte_anomaly_score": 0.17296466863981635,
-   "gte_closeness_anomaly": 5.611392681774271,
+   "gte_anomaly_score": 0.27919147818435086,
+   "gte_closeness_anomaly": 2.7620324626490955,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -684,12 +758,14 @@
    "max": 1.0,
    "label": 0,
    "engine_anomaly": 0.2091,
-   "gte_anomaly_score": 0.1858317009657503,
-   "gte_closeness_anomaly": 5.631297789978714,
+   "gte_anomaly_score": 0.3679667013300184,
+   "gte_closeness_anomaly": 2.802899918623393,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this is an extreme"
+   "llm_raw": " Yes, this is an extreme event for estimated_kp as there is a",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "1751e22dcaa5c19635a959792d3d2927cf41d04b55870552f4337239f8485dbf"
   },
   {
    "time": "2026-10-09T21:04:00",
@@ -697,10 +773,14 @@
    "max": 1.33,
    "label": 0,
    "engine_anomaly": 0.225,
-   "gte_anomaly_score": 0.2716818342087631,
-   "gte_closeness_anomaly": 5.510938750306917,
+   "gte_anomaly_score": 0.36532098278045644,
+   "gte_closeness_anomaly": 2.640784909326477,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "ce7a56174c4b2f8e20ba47ac15402effa3286ac5ad337fe91570b1a5d97d3e5d"
   },
   {
    "time": "2026-10-09T22:38:00",
@@ -708,8 +788,8 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.2465,
-   "gte_anomaly_score": 0.23276569882278178,
-   "gte_closeness_anomaly": 4.670535248123445,
+   "gte_anomaly_score": 0.3591628878127977,
+   "gte_closeness_anomaly": 1.8048591122208506,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -719,8 +799,8 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.384,
-   "gte_anomaly_score": 0.2918812308676495,
-   "gte_closeness_anomaly": 4.119304630912082,
+   "gte_anomaly_score": 0.8059339871103802,
+   "gte_closeness_anomaly": 1.8416038197657945,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -730,12 +810,14 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.2378,
-   "gte_anomaly_score": 0.3098380846922918,
-   "gte_closeness_anomaly": 4.589149375079295,
+   "gte_anomaly_score": 0.6828596621299047,
+   "gte_closeness_anomaly": 1.823540955061798,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this is an extreme"
+   "llm_raw": " Yes, this is an extreme event for estimated_kp as there are multiple",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "4d7e1461b78aace751a191401a789c0147ce56a797b35dab1d38342c798f33b2"
   },
   {
    "time": "2026-10-10T02:59:00",
@@ -743,8 +825,8 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.2426,
-   "gte_anomaly_score": 0.2803586325839314,
-   "gte_closeness_anomaly": 4.631741532861406,
+   "gte_anomaly_score": 0.37303820329116116,
+   "gte_closeness_anomaly": 1.7082407865671763,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -754,8 +836,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.3028,
-   "gte_anomaly_score": 0.3009433404001765,
-   "gte_closeness_anomaly": 4.085240340551851,
+   "gte_anomaly_score": 0.6357980670133264,
+   "gte_closeness_anomaly": 1.610338298689595,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -765,12 +847,14 @@
    "max": 3.0,
    "label": 0,
    "engine_anomaly": 0.3481,
-   "gte_anomaly_score": 0.2951255683769006,
-   "gte_closeness_anomaly": 3.5055660358542844,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.1482670731426865,
+   "gte_closeness_anomaly": 1.3787411340728184,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "dee6a7a21d51ec02aa5608a58a9ba56b2911b38ee04f7e800f235e20d311c16c"
   },
   {
    "time": "2026-10-11T03:21:00",
@@ -778,12 +862,14 @@
    "max": 4.0,
    "label": 0,
    "engine_anomaly": 0.5072,
-   "gte_anomaly_score": 0.6582755725917959,
-   "gte_closeness_anomaly": 3.759872288380034,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.0854767528996736,
+   "gte_closeness_anomaly": 2.648549506939162,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "784a5729ac1b9c2b0889aec2c16fb911db41c3d416419f09d075dc8822fb0c3d"
   },
   {
    "time": "2026-10-11T14:25:00",
@@ -791,12 +877,14 @@
    "max": 4.0,
    "label": 0,
    "engine_anomaly": 0.4138,
-   "gte_anomaly_score": 0.4361935961078972,
-   "gte_closeness_anomaly": 3.245818207292128,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.3329274141860619,
+   "gte_closeness_anomaly": 1.7557570402223495,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this appears to be an extreme event for",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "49b9e9943c6df073dd01f0ab2a514d9af6eff4f97932a8662970b7035e866648"
   },
   {
    "time": "2026-10-11T15:37:00",
@@ -804,8 +892,8 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.2386,
-   "gte_anomaly_score": 0.3262888152665334,
-   "gte_closeness_anomaly": 3.94518974268086,
+   "gte_anomaly_score": 0.7799020363777683,
+   "gte_closeness_anomaly": 1.5923996189182883,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -815,8 +903,8 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.3045,
-   "gte_anomaly_score": 0.40322473473869375,
-   "gte_closeness_anomaly": 4.426388213395572,
+   "gte_anomaly_score": 0.44298269652752625,
+   "gte_closeness_anomaly": 1.9649790268365082,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -826,8 +914,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.3254,
-   "gte_anomaly_score": 0.6606766881987756,
-   "gte_closeness_anomaly": 4.584110143748632,
+   "gte_anomaly_score": 0.8949067557807203,
+   "gte_closeness_anomaly": 2.1795361476833826,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -837,8 +925,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.2764,
-   "gte_anomaly_score": 0.22695742833579086,
-   "gte_closeness_anomaly": 4.303824822317723,
+   "gte_anomaly_score": 0.5246764323613958,
+   "gte_closeness_anomaly": 1.631753435056441,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -848,8 +936,8 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.3083,
-   "gte_anomaly_score": 0.2433654657308021,
-   "gte_closeness_anomaly": 4.66466404346328,
+   "gte_anomaly_score": 0.3901386324373068,
+   "gte_closeness_anomaly": 2.125756844584454,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -859,8 +947,8 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.3164,
-   "gte_anomaly_score": 0.2616238559435396,
-   "gte_closeness_anomaly": 4.899026970080658,
+   "gte_anomaly_score": 0.4362090060647981,
+   "gte_closeness_anomaly": 2.447946125767173,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -870,8 +958,8 @@
    "max": 1.33,
    "label": 0,
    "engine_anomaly": 0.3184,
-   "gte_anomaly_score": 0.26806216854042375,
-   "gte_closeness_anomaly": 5.0032810208684975,
+   "gte_anomaly_score": 0.429584209713704,
+   "gte_closeness_anomaly": 2.5436308306873183,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -881,8 +969,8 @@
    "max": 1.67,
    "label": 0,
    "engine_anomaly": 0.3027,
-   "gte_anomaly_score": 0.2224538956038923,
-   "gte_closeness_anomaly": 4.934817811477069,
+   "gte_anomaly_score": 0.3854784853638136,
+   "gte_closeness_anomaly": 2.307522136098836,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -892,12 +980,14 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.419,
-   "gte_anomaly_score": 0.32274022001725206,
-   "gte_closeness_anomaly": 4.839144053872426,
+   "gte_anomaly_score": 0.7338252763653502,
+   "gte_closeness_anomaly": 3.030875329034968,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this sequence of estimated_kp read",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "1dcf4388d7684cd478d183321abc5145012a1ea0420e1eec91b8f1e1bd07151b"
   },
   {
    "time": "2026-10-12T14:56:00",
@@ -905,8 +995,8 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.3224,
-   "gte_anomaly_score": 0.3172998432780335,
-   "gte_closeness_anomaly": 4.934431846423569,
+   "gte_anomaly_score": 0.6170360168633688,
+   "gte_closeness_anomaly": 2.512682488897835,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -916,8 +1006,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.2018,
-   "gte_anomaly_score": 0.20235353479142004,
-   "gte_closeness_anomaly": 5.898172873721632,
+   "gte_anomaly_score": 0.3014327525661128,
+   "gte_closeness_anomaly": 3.075696828763087,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -927,8 +1017,8 @@
    "max": 1.67,
    "label": 0,
    "engine_anomaly": 0.2352,
-   "gte_anomaly_score": 0.23079909042160118,
-   "gte_closeness_anomaly": 5.440799119508478,
+   "gte_anomaly_score": 0.33862777188071475,
+   "gte_closeness_anomaly": 2.661855757663229,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -938,12 +1028,14 @@
    "max": 1.67,
    "label": 0,
    "engine_anomaly": 0.2382,
-   "gte_anomaly_score": 0.2092794325188267,
-   "gte_closeness_anomaly": 5.389943853218286,
+   "gte_anomaly_score": 0.3552752090707368,
+   "gte_closeness_anomaly": 2.643945424725551,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "91251c72fdf13b3b0f716a90ec8d87f4580dccc47ae45384fd24834b75d93d35"
   },
   {
    "time": "2026-10-12T20:49:00",
@@ -951,10 +1043,14 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.2321,
-   "gte_anomaly_score": 0.2014573717854808,
-   "gte_closeness_anomaly": 4.946064501095764,
+   "gte_anomaly_score": 0.3318898503217365,
+   "gte_closeness_anomaly": 1.9889193647286132,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "03b1918480105d291b2d8ba90874081ec4f0bbe56ee960285b94c393fe4d2644"
   },
   {
    "time": "2026-10-12T22:23:00",
@@ -962,12 +1058,14 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.2393,
-   "gte_anomaly_score": 0.19787666112175686,
-   "gte_closeness_anomaly": 5.036569060873054,
+   "gte_anomaly_score": 0.409352085628436,
+   "gte_closeness_anomaly": 2.361369892946265,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "94a5789e5e7473d08eb62a3913e3916a6fa2b5bb35bc9d6ab6934e8446bc4d83"
   },
   {
    "time": "2026-10-12T23:35:00",
@@ -975,10 +1073,14 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.2343,
-   "gte_anomaly_score": 0.22558176057544913,
-   "gte_closeness_anomaly": 5.258147839965909,
+   "gte_anomaly_score": 0.3377136660237051,
+   "gte_closeness_anomaly": 2.617431580371518,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes, based on the provided data, this sequence of estimated_kp read",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "f7442cfdcac4eb8bd9b83691536a612c30ebc754eeb212cb7cab54a244bd5df6"
   },
   {
    "time": "2026-10-13T01:08:00",
@@ -986,12 +1088,14 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.374,
-   "gte_anomaly_score": 0.28798801740352586,
-   "gte_closeness_anomaly": 4.675660819568991,
+   "gte_anomaly_score": 0.680480150354672,
+   "gte_closeness_anomaly": 2.6992502111128065,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "8088a0f6996bef4d23eaf8cc1858781484a4d5700d5083eea4aaf001967be647"
   },
   {
    "time": "2026-10-13T02:41:00",
@@ -999,12 +1103,14 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.2377,
-   "gte_anomaly_score": 0.46530584756101473,
-   "gte_closeness_anomaly": 3.5743426461922496,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.2002432202112225,
+   "gte_closeness_anomaly": 2.0357532720450164,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this is an extreme"
+   "llm_raw": " Yes, this is an extreme event for estimated_kp. The majority of",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "5ab2c8b5801761ba72ef0392e7d678fdce166094f744955bc3dfe414a3f9996c"
   },
   {
    "time": "2026-10-13T03:54:00",
@@ -1012,12 +1118,14 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.4056,
-   "gte_anomaly_score": 0.5717944103737824,
-   "gte_closeness_anomaly": 4.668597325415574,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.0428748286930816,
+   "gte_closeness_anomaly": 2.4444985648473674,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "39c2f2c3d90b6393eb084ba8d52e7cfb27a454fe2f1b7a5224a097a328444d79"
   },
   {
    "time": "2026-10-13T15:06:00",
@@ -1025,9 +1133,9 @@
    "max": 3.33,
    "label": 0,
    "engine_anomaly": 0.3609,
-   "gte_anomaly_score": 0.5216855575308675,
-   "gte_closeness_anomaly": 3.656566683365271,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.0796331380999056,
+   "gte_closeness_anomaly": 1.6064016839462572,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -1036,9 +1144,9 @@
    "max": 3.0,
    "label": 0,
    "engine_anomaly": 0.1985,
-   "gte_anomaly_score": 0.39517262337216996,
-   "gte_closeness_anomaly": 4.0978248426765616,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.0741886137604384,
+   "gte_closeness_anomaly": 1.3263194199023423,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -1047,8 +1155,8 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.1946,
-   "gte_anomaly_score": 0.44487005596163653,
-   "gte_closeness_anomaly": 5.647643912814312,
+   "gte_anomaly_score": 0.450868325513964,
+   "gte_closeness_anomaly": 2.1905114128293453,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1058,8 +1166,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.2437,
-   "gte_anomaly_score": 0.21922271597990942,
-   "gte_closeness_anomaly": 4.447524455735129,
+   "gte_anomaly_score": 0.46056573911236187,
+   "gte_closeness_anomaly": 1.8315463489351913,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1069,8 +1177,8 @@
    "max": 3.0,
    "label": 0,
    "engine_anomaly": 0.2942,
-   "gte_anomaly_score": 0.5199173675432579,
-   "gte_closeness_anomaly": 4.068390402581215,
+   "gte_anomaly_score": 0.6612266515449252,
+   "gte_closeness_anomaly": 1.9593688593709941,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1080,12 +1188,14 @@
    "max": 3.0,
    "label": 0,
    "engine_anomaly": 0.2224,
-   "gte_anomaly_score": 0.4321647943147141,
-   "gte_closeness_anomaly": 5.336031180276969,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.0564656394133678,
+   "gte_closeness_anomaly": 1.9267032614852169,
+   "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "287aa832510e1be55e7bd52bcf1ea7977fab81c862ad4e3280a69caad41e3cf5"
   },
   {
    "time": "2026-10-13T23:44:00",
@@ -1093,8 +1203,8 @@
    "max": 1.33,
    "label": 0,
    "engine_anomaly": 0.2781,
-   "gte_anomaly_score": 0.23590380128070992,
-   "gte_closeness_anomaly": 5.090497420267776,
+   "gte_anomaly_score": 0.3970114579425693,
+   "gte_closeness_anomaly": 2.928319348248338,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1104,10 +1214,14 @@
    "max": 1.67,
    "label": 0,
    "engine_anomaly": 0.2527,
-   "gte_anomaly_score": 0.16483254092262548,
-   "gte_closeness_anomaly": 4.9896703423706175,
+   "gte_anomaly_score": 0.39868991188309316,
+   "gte_closeness_anomaly": 2.3296076689119167,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "217fc43cda3ca1c94f35f651b0a774c8bc669a907470805d3376652d31a812be"
   },
   {
    "time": "2026-10-14T02:31:00",
@@ -1115,12 +1229,14 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.2562,
-   "gte_anomaly_score": 0.2478819016037532,
-   "gte_closeness_anomaly": 4.57678228102881,
+   "gte_anomaly_score": 0.4914720262849414,
+   "gte_closeness_anomaly": 1.8288618220235064,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "4043dd8500541d6a0d84fc1fdbf1d86ac54c1c014b55c911d6c12cb20a8cc60c"
   },
   {
    "time": "2026-10-14T12:57:00",
@@ -1128,8 +1244,8 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.3784,
-   "gte_anomaly_score": 0.4031870301967368,
-   "gte_closeness_anomaly": 4.507341641107287,
+   "gte_anomaly_score": 0.7303240003698651,
+   "gte_closeness_anomaly": 2.3586076921086727,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1139,8 +1255,8 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.3827,
-   "gte_anomaly_score": 0.3275039611296438,
-   "gte_closeness_anomaly": 4.719684193375757,
+   "gte_anomaly_score": 0.6321334886279163,
+   "gte_closeness_anomaly": 2.4935610902318857,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1150,8 +1266,8 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.2356,
-   "gte_anomaly_score": 0.20695204084502714,
-   "gte_closeness_anomaly": 4.642244646516061,
+   "gte_anomaly_score": 0.42750804208344356,
+   "gte_closeness_anomaly": 1.936788827849942,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1161,8 +1277,8 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.2252,
-   "gte_anomaly_score": 0.20007951142578217,
-   "gte_closeness_anomaly": 4.6493022489717335,
+   "gte_anomaly_score": 0.40862508863340685,
+   "gte_closeness_anomaly": 1.878373383032315,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1172,10 +1288,14 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.2767,
-   "gte_anomaly_score": 0.21396302520071075,
-   "gte_closeness_anomaly": 4.380994314553641,
+   "gte_anomaly_score": 0.518648850826657,
+   "gte_closeness_anomaly": 1.733005495030475,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "cfe8ec3e81aa492c090909e0085a9b4579bd885b62aa669ef01eaea660098976"
   },
   {
    "time": "2026-10-14T20:13:00",
@@ -1183,8 +1303,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.2832,
-   "gte_anomaly_score": 0.3519901796951488,
-   "gte_closeness_anomaly": 3.864293286820152,
+   "gte_anomaly_score": 0.9745388671249323,
+   "gte_closeness_anomaly": 1.4829873019515598,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1194,10 +1314,14 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.5111,
-   "gte_anomaly_score": 0.48658551739660943,
-   "gte_closeness_anomaly": 4.456854941668927,
+   "gte_anomaly_score": 0.7907895312799568,
+   "gte_closeness_anomaly": 2.6203606611547174,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes, this could be considered an extreme event for estimated_kp as it",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "c6318a81347a21292124c6800d880ca83bbed891d93b8a5efc076ff7d13c541b"
   },
   {
    "time": "2026-10-14T23:21:00",
@@ -1205,8 +1329,8 @@
    "max": 2.67,
    "label": 0,
    "engine_anomaly": 0.5163,
-   "gte_anomaly_score": 0.4433090982774822,
-   "gte_closeness_anomaly": 4.566677819887542,
+   "gte_anomaly_score": 0.8975954845670905,
+   "gte_closeness_anomaly": 2.9803639120713394,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1216,12 +1340,14 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.3144,
-   "gte_anomaly_score": 0.3747060424681987,
-   "gte_closeness_anomaly": 4.559919759192288,
+   "gte_anomaly_score": 0.669348263091249,
+   "gte_closeness_anomaly": 1.966234022867796,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, it appears that there is an extreme event",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "9bc04c287745730ea556086ff0d53441570eb2e86aac22655f994ca1efdfaa8c"
   },
   {
    "time": "2026-10-15T02:24:00",
@@ -1229,10 +1355,14 @@
    "max": 2.33,
    "label": 0,
    "engine_anomaly": 0.3125,
-   "gte_anomaly_score": 0.2491363023932155,
-   "gte_closeness_anomaly": 4.455151002325737,
+   "gte_anomaly_score": 0.46802937795582633,
+   "gte_closeness_anomaly": 1.927610494227985,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes, this is an extreme event for estimated_kp as there are multiple",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "3260232f60b64405b889808811041d98f7930a5ae553a6419344f1c4378e0ee8"
   },
   {
    "time": "2026-10-15T04:12:00",
@@ -1240,10 +1370,14 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.2326,
-   "gte_anomaly_score": 0.4713155280987017,
-   "gte_closeness_anomaly": 5.127144484343336,
+   "gte_anomaly_score": 0.5939400318433403,
+   "gte_closeness_anomaly": 2.5387691751686425,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "58a855bb68182cf7a793c2d2b942bc68d498c5d54d34ea71c92424f2c2f64cd2"
   },
   {
    "time": "2026-10-15T05:24:00",
@@ -1251,8 +1385,8 @@
    "max": 2.0,
    "label": 0,
    "engine_anomaly": 0.2061,
-   "gte_anomaly_score": 0.2282988492549693,
-   "gte_closeness_anomaly": 5.200733707358223,
+   "gte_anomaly_score": 0.32387741218887206,
+   "gte_closeness_anomaly": 2.4287773029871085,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1262,12 +1396,14 @@
    "max": 1.0,
    "label": 0,
    "engine_anomaly": 0.2113,
-   "gte_anomaly_score": 0.18101596148739302,
-   "gte_closeness_anomaly": 5.642172061950661,
+   "gte_anomaly_score": 0.28755391336780517,
+   "gte_closeness_anomaly": 2.801499915803387,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "803fd444ac3f2b03102c9c55400cb935feaeb31a7bdea34929e5ef24ecdff011"
   },
   {
    "time": "2026-10-18T23:31:00",
@@ -1275,8 +1411,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.2105,
-   "gte_anomaly_score": 0.111424261344536,
-   "gte_closeness_anomaly": 5.7861087074102455,
+   "gte_anomaly_score": 0.3007419740826878,
+   "gte_closeness_anomaly": 3.31355074737611,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1286,8 +1422,8 @@
    "max": 0.33,
    "label": 0,
    "engine_anomaly": 0.2098,
-   "gte_anomaly_score": 0.1647394792838213,
-   "gte_closeness_anomaly": 6.154251756361051,
+   "gte_anomaly_score": 0.25521488130780395,
+   "gte_closeness_anomaly": 3.6810879391673135,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1297,8 +1433,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.2387,
-   "gte_anomaly_score": 0.15501812289113598,
-   "gte_closeness_anomaly": 5.918913561947816,
+   "gte_anomaly_score": 0.4001250438378502,
+   "gte_closeness_anomaly": 3.430820290894296,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1308,8 +1444,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.1934,
-   "gte_anomaly_score": 0.2375142068225192,
-   "gte_closeness_anomaly": 6.04007845646634,
+   "gte_anomaly_score": 0.31053627459324157,
+   "gte_closeness_anomaly": 3.208728213606963,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1319,8 +1455,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.2299,
-   "gte_anomaly_score": 0.12587218114843843,
-   "gte_closeness_anomaly": 5.713941623228878,
+   "gte_anomaly_score": 0.34220836783812814,
+   "gte_closeness_anomaly": 3.272447889222164,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1330,10 +1466,14 @@
    "max": 0.33,
    "label": 0,
    "engine_anomaly": 0.266,
-   "gte_anomaly_score": 0.17791630244380968,
-   "gte_closeness_anomaly": 5.903943217811454,
+   "gte_anomaly_score": 0.3087345391879758,
+   "gte_closeness_anomaly": 3.397722121604764,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 0,
+   "llm_raw": " No, this is not an extreme event for estimated_kp as the majority",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "664ba660a668ac3eab782f6890959455111224c7e99625dd0693a15c24265d99"
   },
   {
    "time": "2026-10-19T08:06:00",
@@ -1341,8 +1481,8 @@
    "max": 0.33,
    "label": 0,
    "engine_anomaly": 0.2092,
-   "gte_anomaly_score": 0.11788269963650944,
-   "gte_closeness_anomaly": 6.121678878215294,
+   "gte_anomaly_score": 0.2443607693030923,
+   "gte_closeness_anomaly": 3.6460321734066823,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1352,12 +1492,14 @@
    "max": 0.33,
    "label": 0,
    "engine_anomaly": 0.2018,
-   "gte_anomaly_score": 0.23567593998834796,
-   "gte_closeness_anomaly": 6.333108155734102,
+   "gte_anomaly_score": 0.3028812875196695,
+   "gte_closeness_anomaly": 3.4611219655561682,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "0cceecb0d5003d4a55767bd571b2a7832be2f67cba5e38c9913554d5280f93cf"
   },
   {
    "time": "2026-10-19T10:48:00",
@@ -1365,12 +1507,14 @@
    "max": 0.33,
    "label": 0,
    "engine_anomaly": 0.2011,
-   "gte_anomaly_score": 0.11467145202641155,
-   "gte_closeness_anomaly": 6.202797717233914,
+   "gte_anomaly_score": 0.24548330261792695,
+   "gte_closeness_anomaly": 3.656249052701525,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 0,
-   "llm_raw": "no, this is not an"
+   "llm_raw": " No, this is not an extreme event for estimated_kp as the majority",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "e35201343187d154abe784af5db1eb8ff5dc4f9bccc2b3724909b222fd72c686"
   },
   {
    "time": "2026-10-19T12:21:00",
@@ -1378,8 +1522,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.1873,
-   "gte_anomaly_score": 0.23989245767241454,
-   "gte_closeness_anomaly": 6.045942086569012,
+   "gte_anomaly_score": 0.23126718692632248,
+   "gte_closeness_anomaly": 3.135790298361532,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1389,8 +1533,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.1964,
-   "gte_anomaly_score": 0.20516395390739922,
-   "gte_closeness_anomaly": 5.949081082171832,
+   "gte_anomaly_score": 0.260669761242725,
+   "gte_closeness_anomaly": 3.115567366195806,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1400,12 +1544,14 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.2678,
-   "gte_anomaly_score": 0.19215738620793543,
-   "gte_closeness_anomaly": 5.640130590902065,
+   "gte_anomaly_score": 0.3441336703520905,
+   "gte_closeness_anomaly": 3.176191240471237,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes"
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "51d030e130b1a33794460dde1a0e16090c4a9a0dd13adb25ee1953adb669596f"
   },
   {
    "time": "2026-10-19T16:39:00",
@@ -1413,12 +1559,14 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.2787,
-   "gte_anomaly_score": 0.21987059699980493,
-   "gte_closeness_anomaly": 5.619871779072409,
+   "gte_anomaly_score": 0.3552554980633333,
+   "gte_closeness_anomaly": 3.1553838109685244,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 0,
-   "llm_raw": "no, this is not an"
+   "llm_raw": " No, this is not an extreme event for estimated_kp as there are",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "6593f537e58a647aed3f6f81d9b049348a9d572f535d44617c6fd07b2c3125be"
   },
   {
    "time": "2026-10-19T17:49:00",
@@ -1426,8 +1574,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.3851,
-   "gte_anomaly_score": 0.3664129721981764,
-   "gte_closeness_anomaly": 5.6631712127196145,
+   "gte_anomaly_score": 0.5290071657826843,
+   "gte_closeness_anomaly": 3.278491006632746,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1437,10 +1585,14 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.2327,
-   "gte_anomaly_score": 0.2758883736403118,
-   "gte_closeness_anomaly": 5.814056834800865,
+   "gte_anomaly_score": 0.3921467137409897,
+   "gte_closeness_anomaly": 3.361918822847797,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes",
+   "llm_finish_reason": "stop",
+   "llm_request_sha256": "50fdd5833b2489e8e9ad83ba18d9c0f29dbdea33ab0c101a275be12800d26d85"
   },
   {
    "time": "2026-10-19T20:56:00",
@@ -1448,8 +1600,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.184,
-   "gte_anomaly_score": 0.21394678884397722,
-   "gte_closeness_anomaly": 5.98149322876966,
+   "gte_anomaly_score": 0.2521511484365563,
+   "gte_closeness_anomaly": 3.1250478253873295,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1459,8 +1611,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.2013,
-   "gte_anomaly_score": 0.10520286600743337,
-   "gte_closeness_anomaly": 5.735483014615393,
+   "gte_anomaly_score": 0.3014417388730175,
+   "gte_closeness_anomaly": 3.3290562219753816,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1470,8 +1622,8 @@
    "max": 0.67,
    "label": 0,
    "engine_anomaly": 0.2571,
-   "gte_anomaly_score": 0.1679058216826031,
-   "gte_closeness_anomaly": 5.660777268877491,
+   "gte_anomaly_score": 0.24981431251822253,
+   "gte_closeness_anomaly": 3.242592319591618,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1481,10 +1633,14 @@
    "max": 1.0,
    "label": 0,
    "engine_anomaly": 0.2485,
-   "gte_anomaly_score": 0.3717202493868683,
-   "gte_closeness_anomaly": 5.449738231300779,
+   "gte_anomaly_score": 0.40716397313200686,
+   "gte_closeness_anomaly": 3.215354990036335,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 1,
+   "llm_raw": " Yes, this is an extreme event for estimated_kp. The initial ",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "8af464e12db53bfcfc3d8a171724fe8505c8bf11e92682383818f7a2dfcb0d00"
   },
   {
    "time": "2026-10-20T02:27:00",
@@ -1492,8 +1648,8 @@
    "max": 1.0,
    "label": 0,
    "engine_anomaly": 0.2453,
-   "gte_anomaly_score": 0.18325991756908344,
-   "gte_closeness_anomaly": 5.39953943989771,
+   "gte_anomaly_score": 0.31328928070247636,
+   "gte_closeness_anomaly": 3.1336680415341354,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1503,10 +1659,14 @@
    "max": 1.0,
    "label": 0,
    "engine_anomaly": 0.2385,
-   "gte_anomaly_score": 0.30668688333929467,
-   "gte_closeness_anomaly": 5.3253934602935935,
+   "gte_anomaly_score": 0.34077009147364284,
+   "gte_closeness_anomaly": 3.184013805243763,
    "pipeline_alert": 0,
-   "threshold_alert": 0
+   "threshold_alert": 0,
+   "llm_alert": 0,
+   "llm_raw": " No, this is not considered an extreme event for estimated_kp as there",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "c937f5f1ce30f66e57569a19438240b0c414c6e3807b50a41d444b0178895741"
   },
   {
    "time": "2026-10-20T05:35:00",
@@ -1514,8 +1674,8 @@
    "max": 1.0,
    "label": 0,
    "engine_anomaly": 0.2318,
-   "gte_anomaly_score": 0.17406938194028806,
-   "gte_closeness_anomaly": 5.581386812691608,
+   "gte_anomaly_score": 0.2641385583974077,
+   "gte_closeness_anomaly": 2.723453538702894,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -1525,8 +1685,8 @@
    "max": 1.0,
    "label": 0,
    "engine_anomaly": 0.2427,
-   "gte_anomaly_score": 0.1765345458405362,
-   "gte_closeness_anomaly": 5.454801511578814,
+   "gte_anomaly_score": 0.3213987842814397,
+   "gte_closeness_anomaly": 2.7390985759966706,
    "pipeline_alert": 0,
    "threshold_alert": 0
   }

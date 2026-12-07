@@ -11,13 +11,13 @@
  "results": [
   {
    "method": "pipeline_gte_rule",
-   "precision": 0.7031,
-   "recall": 0.8944,
-   "f1": 0.7873,
-   "roc_auc": 0.5812,
-   "tp": 161,
-   "fp": 68,
-   "fn": 19
+   "precision": 1.0,
+   "recall": 0.8556,
+   "f1": 0.9222,
+   "roc_auc": 0.9936,
+   "tp": 154,
+   "fp": 0,
+   "fn": 26
   },
   {
    "method": "threshold_anomaly>0.7",
@@ -40,7 +40,7 @@
    "fn": 0
   }
  ],
- "plain_english_summary": "Source geomag_dst (dst, nT): tested 300 windows (180 real events by 'SWPC storm criterion: min(Dst) <= -50 nT (G1+)', 120 quiet). pipeline_gte_rule: F1 0.787 (P 0.703, R 0.894), AUC 0.5812 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.9548 | raw_llm_prompt: F1 1.000 (P 1.000, R 1.000).",
+ "plain_english_summary": "Source geomag_dst (dst, nT): tested 300 windows (180 real events by 'SWPC storm criterion: min(Dst) <= -50 nT (G1+)', 120 quiet). pipeline_gte_rule: F1 0.922 (P 1.000, R 0.856), AUC 0.9936 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.9548 | raw_llm_prompt: F1 1.000 (P 1.000, R 1.000).",
  "rows": [
   {
    "time": "geomag_dst_20261009_144641",
@@ -48,12 +48,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3472,
-   "gte_anomaly_score": 2.2157454763294333,
-   "gte_closeness_anomaly": 1.0373677509586825,
+   "gte_anomaly_score": 1.2196408654498176,
+   "gte_closeness_anomaly": 2.6477345241254717,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "a3b1b1b481c6defe7e723909bbdad40bacbdc23770e72e47d3e2d7cfe711f4fb"
   },
   {
    "time": "geomag_dst_20261009_151655",
@@ -61,12 +63,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.347,
-   "gte_anomaly_score": 2.214450188477457,
-   "gte_closeness_anomaly": 1.0370573296588963,
+   "gte_anomaly_score": 1.216807113782499,
+   "gte_closeness_anomaly": 2.6508025752323547,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "bb660bf31f61f5a4893271d71e1494e0577901348577b9f62a3616cc24578951"
   },
   {
    "time": "geomag_dst_20261009_154703",
@@ -74,12 +78,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3487,
-   "gte_anomaly_score": 2.1586085844169554,
-   "gte_closeness_anomaly": 1.060795642885345,
+   "gte_anomaly_score": 1.2195570730006178,
+   "gte_closeness_anomaly": 2.6473346849321744,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "e70053448136affa2c3efbc04cda9de9705400eace5e7a2787b9814c0b82cda8"
   },
   {
    "time": "geomag_dst_20261009_161717",
@@ -87,12 +93,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3487,
-   "gte_anomaly_score": 2.1586085844169554,
-   "gte_closeness_anomaly": 1.060795642885345,
+   "gte_anomaly_score": 1.2195570730006178,
+   "gte_closeness_anomaly": 2.6473346849321744,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "e70053448136affa2c3efbc04cda9de9705400eace5e7a2787b9814c0b82cda8"
   },
   {
    "time": "geomag_dst_20261009_164727",
@@ -100,12 +108,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3494,
-   "gte_anomaly_score": 2.0781244705133886,
-   "gte_closeness_anomaly": 1.1017958535681096,
+   "gte_anomaly_score": 1.2043554701840722,
+   "gte_closeness_anomaly": 2.673517833824113,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "7dbdd51429faceed24c3515487fd44d1eec4220dc37fa4b76edf66a1b2d40218"
   },
   {
    "time": "geomag_dst_20261009_171735",
@@ -113,12 +123,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3493,
-   "gte_anomaly_score": 2.07639446041465,
-   "gte_closeness_anomaly": 1.1035998654573245,
+   "gte_anomaly_score": 1.202887183271659,
+   "gte_closeness_anomaly": 2.675678013400595,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "201098b5c792fcd9f7a9c9419f6c0c3fcfa413e16564235c40bd8cc767092c24"
   },
   {
    "time": "geomag_dst_20261009_174753",
@@ -126,12 +138,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3496,
-   "gte_anomaly_score": 1.882074205974858,
-   "gte_closeness_anomaly": 1.1725249175380354,
+   "gte_anomaly_score": 1.159316174439002,
+   "gte_closeness_anomaly": 2.7369510176854694,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this window of 100 recent",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "72b6531d54de25a21d09db3c3cc853d696993a487c1ba7ed7548ae1045ea4aed"
   },
   {
    "time": "geomag_dst_20261009_181803",
@@ -139,12 +153,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3496,
-   "gte_anomaly_score": 1.882074205974858,
-   "gte_closeness_anomaly": 1.1725249175380354,
+   "gte_anomaly_score": 1.159316174439002,
+   "gte_closeness_anomaly": 2.7369510176854694,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this window of 100 recent",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "72b6531d54de25a21d09db3c3cc853d696993a487c1ba7ed7548ae1045ea4aed"
   },
   {
    "time": "geomag_dst_20261009_184815",
@@ -152,12 +168,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3499,
-   "gte_anomaly_score": 1.7262956747291238,
-   "gte_closeness_anomaly": 1.2685690560444889,
+   "gte_anomaly_score": 1.1106380283930903,
+   "gte_closeness_anomaly": 2.80603366091899,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "bc96dc1df8dd88397eeb5b8b57107bed75fd94a6d52d7ce4abcec2f407e5c4b7"
   },
   {
    "time": "geomag_dst_20261009_191823",
@@ -165,12 +183,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3499,
-   "gte_anomaly_score": 1.7262956747291238,
-   "gte_closeness_anomaly": 1.2685690560444889,
+   "gte_anomaly_score": 1.1106380283930903,
+   "gte_closeness_anomaly": 2.80603366091899,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "bc96dc1df8dd88397eeb5b8b57107bed75fd94a6d52d7ce4abcec2f407e5c4b7"
   },
   {
    "time": "geomag_dst_20261009_194842",
@@ -178,12 +198,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3513,
-   "gte_anomaly_score": 1.689612860780443,
-   "gte_closeness_anomaly": 1.2906868503598097,
+   "gte_anomaly_score": 1.1227036315746501,
+   "gte_closeness_anomaly": 2.8058258810455703,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "804dcd99e0d7bf6916976618650b6de4cb6907432d26e6082c6397fd3abea64e"
   },
   {
    "time": "geomag_dst_20261009_201856",
@@ -191,12 +213,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3515,
-   "gte_anomaly_score": 1.6786001599857083,
-   "gte_closeness_anomaly": 1.2989614057615653,
+   "gte_anomaly_score": 1.1234122746370927,
+   "gte_closeness_anomaly": 2.8045513386861276,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "bf72cf8173800ce36ed95e71ca610ea5e23fba67fd79d93099c3ffdf145a99b2"
   },
   {
    "time": "geomag_dst_20261009_204909",
@@ -204,12 +228,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3537,
-   "gte_anomaly_score": 1.519536827532122,
-   "gte_closeness_anomaly": 1.3879947800844321,
+   "gte_anomaly_score": 1.150726725505595,
+   "gte_closeness_anomaly": 2.7437985284697994,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "c91fabcfac420e6beb6b551d312bfe4b06c5b99693d10465b06c91a0cfbfefc7"
   },
   {
    "time": "geomag_dst_20261009_211919",
@@ -217,12 +243,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3537,
-   "gte_anomaly_score": 1.519536827532122,
-   "gte_closeness_anomaly": 1.3879947800844321,
+   "gte_anomaly_score": 1.150726725505595,
+   "gte_closeness_anomaly": 2.7437985284697994,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "c91fabcfac420e6beb6b551d312bfe4b06c5b99693d10465b06c91a0cfbfefc7"
   },
   {
    "time": "geomag_dst_20261009_214943",
@@ -230,12 +258,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3561,
-   "gte_anomaly_score": 1.5114293576953608,
-   "gte_closeness_anomaly": 1.3710671826545473,
+   "gte_anomaly_score": 1.2098036851979581,
+   "gte_closeness_anomaly": 2.653062838846961,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "30f3e8be5690787a2f7533adbc547ec46bd9e9123429bfc3bea34a1cbf438150"
   },
   {
    "time": "geomag_dst_20261009_222002",
@@ -243,12 +273,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3561,
-   "gte_anomaly_score": 1.5114293576953608,
-   "gte_closeness_anomaly": 1.3710671826545473,
+   "gte_anomaly_score": 1.2098036851979581,
+   "gte_closeness_anomaly": 2.653062838846961,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this window of 100 recent",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "30f3e8be5690787a2f7533adbc547ec46bd9e9123429bfc3bea34a1cbf438150"
   },
   {
    "time": "geomag_dst_20261009_225003",
@@ -256,12 +288,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3539,
-   "gte_anomaly_score": 1.545723677339317,
-   "gte_closeness_anomaly": 1.2775554073556266,
+   "gte_anomaly_score": 1.2326916008590745,
+   "gte_closeness_anomaly": 2.580383348718656,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this window of 100 recent",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "6fe71b2670f96f0edaa8833ad28d37a67809cf8a482a0b426810f50562174c9a"
   },
   {
    "time": "geomag_dst_20261009_232012",
@@ -269,12 +303,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3539,
-   "gte_anomaly_score": 1.545723677339317,
-   "gte_closeness_anomaly": 1.2775554073556266,
+   "gte_anomaly_score": 1.2326916008590745,
+   "gte_closeness_anomaly": 2.580383348718656,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this window of 100 recent",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "6fe71b2670f96f0edaa8833ad28d37a67809cf8a482a0b426810f50562174c9a"
   },
   {
    "time": "geomag_dst_20261009_235024",
@@ -282,12 +318,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.36,
-   "gte_anomaly_score": 1.536420045960512,
-   "gte_closeness_anomaly": 1.3256683693734903,
+   "gte_anomaly_score": 1.3170812851572269,
+   "gte_closeness_anomaly": 2.460111727124473,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this window of 100 recent",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "f216cd7b0a831ecd500ec902466c979396fb4f44099b3563683b0c4b7d7f522d"
   },
   {
    "time": "geomag_dst_20261010_002032",
@@ -295,12 +333,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3555,
-   "gte_anomaly_score": 1.5618243977929753,
-   "gte_closeness_anomaly": 1.2663344822597753,
+   "gte_anomaly_score": 1.2759628329151376,
+   "gte_closeness_anomaly": 2.4874604716571014,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this window of 100 recent",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "92acd5d33584d684b47efede322d191afa6afb576e228045574db62e626884c7"
   },
   {
    "time": "geomag_dst_20261010_005044",
@@ -308,12 +348,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3576,
-   "gte_anomaly_score": 1.4776188749324215,
-   "gte_closeness_anomaly": 1.304940462918102,
+   "gte_anomaly_score": 1.3115765168737712,
+   "gte_closeness_anomaly": 2.446960153133819,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this window of 100 recent",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "2514e41d0170d21ca7aa11a02f72d9c4bb4e7ce30cba9ebc2fc942f21e86148e"
   },
   {
    "time": "geomag_dst_20261010_012052",
@@ -321,12 +363,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3552,
-   "gte_anomaly_score": 1.4913002837304583,
-   "gte_closeness_anomaly": 1.3069550925980722,
+   "gte_anomaly_score": 1.2843522417494393,
+   "gte_closeness_anomaly": 2.4635115880498817,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "c7afa5caa396995202a48f2ae85faf8e1d3bbd79b322746b54a39f1cd0196069"
   },
   {
    "time": "geomag_dst_20261010_015102",
@@ -334,12 +378,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3279,
-   "gte_anomaly_score": 1.4500291821142155,
-   "gte_closeness_anomaly": 1.2383951635643489,
+   "gte_anomaly_score": 1.0070132537845864,
+   "gte_closeness_anomaly": 2.7657008340692477,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "d0cf504b7ff6863445d85423d5aec52bae2d1b19f981de399218417cbd029c08"
   },
   {
    "time": "geomag_dst_20261010_022111",
@@ -347,12 +393,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3279,
-   "gte_anomaly_score": 1.4500291821142155,
-   "gte_closeness_anomaly": 1.2383951635643489,
+   "gte_anomaly_score": 1.0070132537845864,
+   "gte_closeness_anomaly": 2.7657008340692477,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "d0cf504b7ff6863445d85423d5aec52bae2d1b19f981de399218417cbd029c08"
   },
   {
    "time": "geomag_dst_20261010_025126",
@@ -360,12 +408,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3292,
-   "gte_anomaly_score": 1.439929360187784,
-   "gte_closeness_anomaly": 1.2195982972094563,
+   "gte_anomaly_score": 1.0381478868434983,
+   "gte_closeness_anomaly": 2.718455285818758,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "2b07b8c759419ce17ba0e8c3bf0a8a09d3099c7b077486ead509dc78de7c0ea2"
   },
   {
    "time": "geomag_dst_20261010_032133",
@@ -373,12 +423,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3291,
-   "gte_anomaly_score": 1.4337000782112839,
-   "gte_closeness_anomaly": 1.2171059942825369,
+   "gte_anomaly_score": 1.042996467004501,
+   "gte_closeness_anomaly": 2.7149634747453053,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "247f5a8d725a4a6b6a62d7e56f6f870526f7f968ad7e95ca88f5b6ad0d8966d1"
   },
   {
    "time": "geomag_dst_20261010_035146",
@@ -386,12 +438,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3295,
-   "gte_anomaly_score": 1.3089320267753253,
-   "gte_closeness_anomaly": 1.2474272916010571,
+   "gte_anomaly_score": 1.061060422409573,
+   "gte_closeness_anomaly": 2.7099161707544104,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "3911d49458f649ca3d347903e96ae96df46280d6eba0845d05d164fa1d40a5a9"
   },
   {
    "time": "geomag_dst_20261010_042154",
@@ -399,12 +453,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3302,
-   "gte_anomaly_score": 1.3529793201803597,
-   "gte_closeness_anomaly": 1.2429287552278416,
+   "gte_anomaly_score": 1.0606093465137931,
+   "gte_closeness_anomaly": 2.698471254712479,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "069c1b5bd417fffc809ae52c5d755884b6da151522129441efa007e9c8b5b34b"
   },
   {
    "time": "geomag_dst_20261010_045209",
@@ -412,12 +468,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3325,
-   "gte_anomaly_score": 1.3931069978084016,
-   "gte_closeness_anomaly": 1.2367363457518472,
+   "gte_anomaly_score": 1.0788894847206694,
+   "gte_closeness_anomaly": 2.662742682692818,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "f0e79de13d8ad2a4d031d11bbb7eaf551d42efc3f14b0648f33d70ad8b90918b"
   },
   {
    "time": "geomag_dst_20261010_052218",
@@ -425,12 +483,14 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3326,
-   "gte_anomaly_score": 1.3944426593177828,
-   "gte_closeness_anomaly": 1.2377528614539428,
+   "gte_anomaly_score": 1.0791548317762591,
+   "gte_closeness_anomaly": 2.6630946835520115,
    "pipeline_alert": 1,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "5c755b98949a217a117e6540946619dc820152ccb163956ddade44c07378052f"
   },
   {
    "time": "geomag_dst_20261010_055231",
@@ -438,8 +498,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3353,
-   "gte_anomaly_score": 1.1801767585866096,
-   "gte_closeness_anomaly": 1.468239216914419,
+   "gte_anomaly_score": 1.125255087566151,
+   "gte_closeness_anomaly": 2.609708023538255,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -449,8 +509,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3353,
-   "gte_anomaly_score": 1.1801767585866096,
-   "gte_closeness_anomaly": 1.468239216914419,
+   "gte_anomaly_score": 1.125255087566151,
+   "gte_closeness_anomaly": 2.609708023538255,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -460,9 +520,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3287,
-   "gte_anomaly_score": 0.6372888599053744,
-   "gte_closeness_anomaly": 1.678100398348726,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.0659956650212632,
+   "gte_closeness_anomaly": 2.8831668502480694,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -471,9 +531,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.329,
-   "gte_anomaly_score": 0.6171924057594251,
-   "gte_closeness_anomaly": 1.767302311566755,
-   "pipeline_alert": 0,
+   "gte_anomaly_score": 1.0599802084539154,
+   "gte_closeness_anomaly": 2.970773839825438,
+   "pipeline_alert": 1,
    "threshold_alert": 0
   },
   {
@@ -482,8 +542,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.1882,
-   "gte_anomaly_score": 1.1478021086652668,
-   "gte_closeness_anomaly": 8.003050737507401,
+   "gte_anomaly_score": 1.1547597227965472,
+   "gte_closeness_anomaly": 10.967317606217193,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -493,8 +553,8 @@
    "max": 39.0,
    "label": 1,
    "engine_anomaly": 0.0405,
-   "gte_anomaly_score": 1.0946496373956827,
-   "gte_closeness_anomaly": 16.035237781271242,
+   "gte_anomaly_score": 1.1219565138681076,
+   "gte_closeness_anomaly": 19.83817588653548,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -504,8 +564,8 @@
    "max": 39.0,
    "label": 1,
    "engine_anomaly": 0.086,
-   "gte_anomaly_score": 1.1015379074332239,
-   "gte_closeness_anomaly": 12.637271785995777,
+   "gte_anomaly_score": 1.1312940991309721,
+   "gte_closeness_anomaly": 15.970565179782962,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -515,8 +575,8 @@
    "max": 38.0,
    "label": 1,
    "engine_anomaly": 0.0882,
-   "gte_anomaly_score": 1.1034783513136996,
-   "gte_closeness_anomaly": 12.294472762728256,
+   "gte_anomaly_score": 1.1323644320921558,
+   "gte_closeness_anomaly": 15.600957044384273,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -526,8 +586,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.2083,
-   "gte_anomaly_score": 1.118429451206928,
-   "gte_closeness_anomaly": 8.114760562105333,
+   "gte_anomaly_score": 1.1358498688221408,
+   "gte_closeness_anomaly": 10.828698510489335,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -537,8 +597,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.1991,
-   "gte_anomaly_score": 1.127506976791385,
-   "gte_closeness_anomaly": 7.915896180284034,
+   "gte_anomaly_score": 1.152530870881103,
+   "gte_closeness_anomaly": 10.650638778352441,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -548,8 +608,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.1695,
-   "gte_anomaly_score": 1.127892522621715,
-   "gte_closeness_anomaly": 8.878869173349987,
+   "gte_anomaly_score": 1.1319454416572479,
+   "gte_closeness_anomaly": 12.21763185313784,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -559,8 +619,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.1695,
-   "gte_anomaly_score": 1.127892522621715,
-   "gte_closeness_anomaly": 8.878869173349987,
+   "gte_anomaly_score": 1.1319454416572479,
+   "gte_closeness_anomaly": 12.21763185313784,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -570,8 +630,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3384,
-   "gte_anomaly_score": 1.1891419288947038,
-   "gte_closeness_anomaly": 10.100099610973,
+   "gte_anomaly_score": 1.2522396315238697,
+   "gte_closeness_anomaly": 12.713142439598345,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -581,8 +641,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3807,
-   "gte_anomaly_score": 1.1763516848554787,
-   "gte_closeness_anomaly": 11.445503806537129,
+   "gte_anomaly_score": 1.2496658657316577,
+   "gte_closeness_anomaly": 14.050379396054828,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -592,8 +652,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4446,
-   "gte_anomaly_score": 1.1996535697407587,
-   "gte_closeness_anomaly": 10.818943183232903,
+   "gte_anomaly_score": 1.3141392353217307,
+   "gte_closeness_anomaly": 12.957645821645531,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -603,8 +663,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4509,
-   "gte_anomaly_score": 1.277093033803698,
-   "gte_closeness_anomaly": 8.525224410451264,
+   "gte_anomaly_score": 1.4604388449294348,
+   "gte_closeness_anomaly": 10.152606044476494,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -614,8 +674,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4633,
-   "gte_anomaly_score": 1.2636885346710682,
-   "gte_closeness_anomaly": 8.919698453375577,
+   "gte_anomaly_score": 1.445522300140404,
+   "gte_closeness_anomaly": 10.573305296898061,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -625,8 +685,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4581,
-   "gte_anomaly_score": 1.337467746923515,
-   "gte_closeness_anomaly": 7.2700464513582475,
+   "gte_anomaly_score": 1.5885784190979118,
+   "gte_closeness_anomaly": 8.617534170115324,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -636,8 +696,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4566,
-   "gte_anomaly_score": 1.337205392273886,
-   "gte_closeness_anomaly": 7.338702089416536,
+   "gte_anomaly_score": 1.5825258032033702,
+   "gte_closeness_anomaly": 8.699033633139209,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -647,8 +707,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4503,
-   "gte_anomaly_score": 1.4074609524160404,
-   "gte_closeness_anomaly": 6.446028368660441,
+   "gte_anomaly_score": 1.7016121080333801,
+   "gte_closeness_anomaly": 7.62086056302243,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -658,8 +718,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4505,
-   "gte_anomaly_score": 1.4117697128744564,
-   "gte_closeness_anomaly": 6.390162727189134,
+   "gte_anomaly_score": 1.7080130179805815,
+   "gte_closeness_anomaly": 7.561253766139901,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -669,9 +729,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4461,
-   "gte_anomaly_score": 1.4926174981994844,
-   "gte_closeness_anomaly": 5.605271967494035,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 1.8329340780671197,
+   "gte_closeness_anomaly": 6.688410002611507,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -680,9 +740,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4458,
-   "gte_anomaly_score": 1.4477586669137827,
-   "gte_closeness_anomaly": 6.047332302100662,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 1.7700542122508516,
+   "gte_closeness_anomaly": 7.163475441914747,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -691,9 +751,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4433,
-   "gte_anomaly_score": 1.4979852588513571,
-   "gte_closeness_anomaly": 5.9246656149963695,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 1.819644948487596,
+   "gte_closeness_anomaly": 7.009540643508314,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -702,9 +762,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4433,
-   "gte_anomaly_score": 1.4979852588513571,
-   "gte_closeness_anomaly": 5.9246656149963695,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 1.819644948487596,
+   "gte_closeness_anomaly": 7.009540643508314,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -713,9 +773,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4421,
-   "gte_anomaly_score": 1.4837766527286176,
-   "gte_closeness_anomaly": 5.811594320305832,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 1.826050407238055,
+   "gte_closeness_anomaly": 6.883786813128035,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -724,9 +784,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4424,
-   "gte_anomaly_score": 1.4809867956628302,
-   "gte_closeness_anomaly": 5.845770002536389,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 1.8213155596467698,
+   "gte_closeness_anomaly": 6.9212880061869955,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -735,9 +795,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4397,
-   "gte_anomaly_score": 1.500022863566833,
-   "gte_closeness_anomaly": 5.601480268909187,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 1.8784906480892931,
+   "gte_closeness_anomaly": 6.638479562000592,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -746,9 +806,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4406,
-   "gte_anomaly_score": 1.4871314553902366,
-   "gte_closeness_anomaly": 5.732347200941687,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 1.8579627827039948,
+   "gte_closeness_anomaly": 6.783146953427343,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -757,9 +817,9 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4403,
-   "gte_anomaly_score": 1.5011362380291136,
-   "gte_closeness_anomaly": 5.729104122907012,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 1.851878069967982,
+   "gte_closeness_anomaly": 6.773999895445998,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -768,8 +828,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4259,
-   "gte_anomaly_score": 1.6937084350080067,
-   "gte_closeness_anomaly": 4.176571999068441,
+   "gte_anomaly_score": 2.193094895735218,
+   "gte_closeness_anomaly": 5.203611444233706,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -779,8 +839,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4259,
-   "gte_anomaly_score": 1.7048536113460095,
-   "gte_closeness_anomaly": 4.020056698933905,
+   "gte_anomaly_score": 2.219970702511079,
+   "gte_closeness_anomaly": 5.030700041395006,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -790,8 +850,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4256,
-   "gte_anomaly_score": 1.7034162972312759,
-   "gte_closeness_anomaly": 4.049258366461363,
+   "gte_anomaly_score": 2.2157191812250248,
+   "gte_closeness_anomaly": 5.061805695033491,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -801,8 +861,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4249,
-   "gte_anomaly_score": 1.7341166912801713,
-   "gte_closeness_anomaly": 3.763050290727983,
+   "gte_anomaly_score": 2.2897239380882257,
+   "gte_closeness_anomaly": 4.637055798816575,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -812,8 +872,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4249,
-   "gte_anomaly_score": 1.7341166912801713,
-   "gte_closeness_anomaly": 3.763050290727983,
+   "gte_anomaly_score": 2.2897239380882257,
+   "gte_closeness_anomaly": 4.637055798816575,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -823,8 +883,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4241,
-   "gte_anomaly_score": 1.7065655086074232,
-   "gte_closeness_anomaly": 4.037893816890349,
+   "gte_anomaly_score": 2.210631793763691,
+   "gte_closeness_anomaly": 5.104335709391239,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -834,8 +894,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4241,
-   "gte_anomaly_score": 1.7065655086074232,
-   "gte_closeness_anomaly": 4.037893816890349,
+   "gte_anomaly_score": 2.210631793763691,
+   "gte_closeness_anomaly": 5.104335709391239,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -845,8 +905,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4233,
-   "gte_anomaly_score": 1.7531832461851131,
-   "gte_closeness_anomaly": 3.74344200169472,
+   "gte_anomaly_score": 2.30436399743836,
+   "gte_closeness_anomaly": 4.652772605452911,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -856,8 +916,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4233,
-   "gte_anomaly_score": 1.7531832461851131,
-   "gte_closeness_anomaly": 3.74344200169472,
+   "gte_anomaly_score": 2.30436399743836,
+   "gte_closeness_anomaly": 4.652772605452911,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -867,8 +927,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4226,
-   "gte_anomaly_score": 1.7616268810267475,
-   "gte_closeness_anomaly": 3.614797481579911,
+   "gte_anomaly_score": 2.335095335399217,
+   "gte_closeness_anomaly": 4.459417280204546,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -878,8 +938,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4226,
-   "gte_anomaly_score": 1.761816392496823,
-   "gte_closeness_anomaly": 3.6087251513684593,
+   "gte_anomaly_score": 2.335726442966877,
+   "gte_closeness_anomaly": 4.452524350313263,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -889,8 +949,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4221,
-   "gte_anomaly_score": 1.7540689227271304,
-   "gte_closeness_anomaly": 3.5967230622848008,
+   "gte_anomaly_score": 2.310691865411218,
+   "gte_closeness_anomaly": 4.443901443053095,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -900,8 +960,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4221,
-   "gte_anomaly_score": 1.7540689227271304,
-   "gte_closeness_anomaly": 3.5967230622848008,
+   "gte_anomaly_score": 2.310691865411218,
+   "gte_closeness_anomaly": 4.443901443053095,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -911,8 +971,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4217,
-   "gte_anomaly_score": 1.7518319396657174,
-   "gte_closeness_anomaly": 3.601753028837868,
+   "gte_anomaly_score": 2.2620804148341795,
+   "gte_closeness_anomaly": 4.4973039901651735,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -922,8 +982,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4217,
-   "gte_anomaly_score": 1.7518319396657174,
-   "gte_closeness_anomaly": 3.601753028837868,
+   "gte_anomaly_score": 2.2620804148341795,
+   "gte_closeness_anomaly": 4.4973039901651735,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -933,8 +993,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4213,
-   "gte_anomaly_score": 1.8885777009220925,
-   "gte_closeness_anomaly": 3.4014724554950297,
+   "gte_anomaly_score": 2.372962102841144,
+   "gte_closeness_anomaly": 4.240278976488847,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -944,8 +1004,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4213,
-   "gte_anomaly_score": 1.8603396931353715,
-   "gte_closeness_anomaly": 3.4411558642815385,
+   "gte_anomaly_score": 2.3346105220633007,
+   "gte_closeness_anomaly": 4.295026676395928,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -955,8 +1015,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4209,
-   "gte_anomaly_score": 1.8946867036153183,
-   "gte_closeness_anomaly": 3.4163433598019495,
+   "gte_anomaly_score": 2.3652589185230646,
+   "gte_closeness_anomaly": 4.261194186303695,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -966,8 +1026,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4209,
-   "gte_anomaly_score": 1.894530725711773,
-   "gte_closeness_anomaly": 3.415037124222285,
+   "gte_anomaly_score": 2.3650427868692963,
+   "gte_closeness_anomaly": 4.259967518441454,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -977,8 +1037,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4208,
-   "gte_anomaly_score": 1.9046751599388314,
-   "gte_closeness_anomaly": 3.42816072625605,
+   "gte_anomaly_score": 2.357950722580876,
+   "gte_closeness_anomaly": 4.28066486009429,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -988,8 +1048,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4207,
-   "gte_anomaly_score": 1.9049865960668824,
-   "gte_closeness_anomaly": 3.4264287488481466,
+   "gte_anomaly_score": 2.3582475312890208,
+   "gte_closeness_anomaly": 4.278602791695079,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -999,8 +1059,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4206,
-   "gte_anomaly_score": 1.8352041606576006,
-   "gte_closeness_anomaly": 3.265917389437413,
+   "gte_anomaly_score": 2.310166082364816,
+   "gte_closeness_anomaly": 4.045259091769539,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1010,8 +1070,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4205,
-   "gte_anomaly_score": 1.8386058111874033,
-   "gte_closeness_anomaly": 3.257490228772146,
+   "gte_anomaly_score": 2.313998142819745,
+   "gte_closeness_anomaly": 4.0350631321727,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1021,8 +1081,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4201,
-   "gte_anomaly_score": 1.796354232216424,
-   "gte_closeness_anomaly": 3.250005544154349,
+   "gte_anomaly_score": 2.2344716932344997,
+   "gte_closeness_anomaly": 4.027548753852438,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1032,8 +1092,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4201,
-   "gte_anomaly_score": 1.7910505067051914,
-   "gte_closeness_anomaly": 3.252965222828633,
+   "gte_anomaly_score": 2.233513351425111,
+   "gte_closeness_anomaly": 4.030297156358725,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1043,8 +1103,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4195,
-   "gte_anomaly_score": 1.8291167805404556,
-   "gte_closeness_anomaly": 3.2691719636253382,
+   "gte_anomaly_score": 2.3155262217037245,
+   "gte_closeness_anomaly": 4.041759814726463,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1054,8 +1114,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4195,
-   "gte_anomaly_score": 1.8287520430264794,
-   "gte_closeness_anomaly": 3.2705318509931787,
+   "gte_anomaly_score": 2.315080483670767,
+   "gte_closeness_anomaly": 4.043323151957943,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1065,8 +1125,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4109,
-   "gte_anomaly_score": 1.885875876731574,
-   "gte_closeness_anomaly": 3.539321540870861,
+   "gte_anomaly_score": 2.198417474202155,
+   "gte_closeness_anomaly": 4.351468382208827,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1076,8 +1136,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4104,
-   "gte_anomaly_score": 1.8849215858428667,
-   "gte_closeness_anomaly": 3.546210709653135,
+   "gte_anomaly_score": 2.2001752923297024,
+   "gte_closeness_anomaly": 4.354894517440253,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1087,8 +1147,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4104,
-   "gte_anomaly_score": 1.8849215858428667,
-   "gte_closeness_anomaly": 3.546210709653135,
+   "gte_anomaly_score": 2.2001752923297024,
+   "gte_closeness_anomaly": 4.354894517440253,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1098,8 +1158,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4097,
-   "gte_anomaly_score": 1.843377306978368,
-   "gte_closeness_anomaly": 3.61223370460198,
+   "gte_anomaly_score": 2.1298890691511185,
+   "gte_closeness_anomaly": 4.448408369357836,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1109,8 +1169,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4098,
-   "gte_anomaly_score": 1.8187325709168465,
-   "gte_closeness_anomaly": 3.6470819191186026,
+   "gte_anomaly_score": 2.0965728344165906,
+   "gte_closeness_anomaly": 4.498928683549383,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1120,8 +1180,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4093,
-   "gte_anomaly_score": 1.876047422160462,
-   "gte_closeness_anomaly": 3.5855524433820625,
+   "gte_anomaly_score": 2.191038491343729,
+   "gte_closeness_anomaly": 4.399116775065803,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1131,8 +1191,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4093,
-   "gte_anomaly_score": 1.876047422160462,
-   "gte_closeness_anomaly": 3.5855524433820625,
+   "gte_anomaly_score": 2.191038491343729,
+   "gte_closeness_anomaly": 4.399116775065803,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1142,8 +1202,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4087,
-   "gte_anomaly_score": 1.8465042368686986,
-   "gte_closeness_anomaly": 3.6341105596934584,
+   "gte_anomaly_score": 2.152017715416707,
+   "gte_closeness_anomaly": 4.465711293600549,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1153,8 +1213,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4087,
-   "gte_anomaly_score": 1.8465042368686986,
-   "gte_closeness_anomaly": 3.6341105596934584,
+   "gte_anomaly_score": 2.152017715416707,
+   "gte_closeness_anomaly": 4.465711293600549,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1164,8 +1224,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4088,
-   "gte_anomaly_score": 1.792356622049683,
-   "gte_closeness_anomaly": 3.5239739745558962,
+   "gte_anomaly_score": 2.1599086733607,
+   "gte_closeness_anomaly": 4.335097479453771,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1175,8 +1235,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4088,
-   "gte_anomaly_score": 1.792356622049683,
-   "gte_closeness_anomaly": 3.5239739745558962,
+   "gte_anomaly_score": 2.1599086733607,
+   "gte_closeness_anomaly": 4.335097479453771,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1186,8 +1246,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4089,
-   "gte_anomaly_score": 1.8417344392809885,
-   "gte_closeness_anomaly": 3.641522400712848,
+   "gte_anomaly_score": 2.141547781876833,
+   "gte_closeness_anomaly": 4.483123464671421,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1197,8 +1257,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4088,
-   "gte_anomaly_score": 1.841748775590751,
-   "gte_closeness_anomaly": 3.64187790003493,
+   "gte_anomaly_score": 2.141488247971048,
+   "gte_closeness_anomaly": 4.483366329074153,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1208,8 +1268,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.409,
-   "gte_anomaly_score": 1.842867892134355,
-   "gte_closeness_anomaly": 3.625534790393099,
+   "gte_anomaly_score": 2.1486742752929,
+   "gte_closeness_anomaly": 4.461461569536145,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1219,8 +1279,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.409,
-   "gte_anomaly_score": 1.842867892134355,
-   "gte_closeness_anomaly": 3.625534790393099,
+   "gte_anomaly_score": 2.1486742752929,
+   "gte_closeness_anomaly": 4.461461569536145,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1230,8 +1290,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4093,
-   "gte_anomaly_score": 1.8707758126816698,
-   "gte_closeness_anomaly": 3.569273245152318,
+   "gte_anomaly_score": 2.191965919309472,
+   "gte_closeness_anomaly": 4.383168445814048,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1241,8 +1301,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4093,
-   "gte_anomaly_score": 1.8707758126816698,
-   "gte_closeness_anomaly": 3.569273245152318,
+   "gte_anomaly_score": 2.191965919309472,
+   "gte_closeness_anomaly": 4.383168445814048,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1252,8 +1312,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4098,
-   "gte_anomaly_score": 1.7831820954327746,
-   "gte_closeness_anomaly": 3.48184017148645,
+   "gte_anomaly_score": 2.1442453010560643,
+   "gte_closeness_anomaly": 4.2905714250484746,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1263,8 +1323,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4098,
-   "gte_anomaly_score": 1.7842486432369349,
-   "gte_closeness_anomaly": 3.478116100548314,
+   "gte_anomaly_score": 2.1453215632531935,
+   "gte_closeness_anomaly": 4.286054024567932,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1274,8 +1334,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4105,
-   "gte_anomaly_score": 1.7486900069299887,
-   "gte_closeness_anomaly": 3.3049540197999434,
+   "gte_anomaly_score": 2.216834783667797,
+   "gte_closeness_anomaly": 4.0447077733512,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1285,8 +1345,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4105,
-   "gte_anomaly_score": 1.7486900069299887,
-   "gte_closeness_anomaly": 3.3049540197999434,
+   "gte_anomaly_score": 2.216834783667797,
+   "gte_closeness_anomaly": 4.0447077733512,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1296,8 +1356,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4112,
-   "gte_anomaly_score": 1.7147607007018109,
-   "gte_closeness_anomaly": 3.2813518578455776,
+   "gte_anomaly_score": 2.2029042757401074,
+   "gte_closeness_anomaly": 4.0159165191154695,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1307,8 +1367,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4112,
-   "gte_anomaly_score": 1.7219814028149716,
-   "gte_closeness_anomaly": 3.255450489823969,
+   "gte_anomaly_score": 2.2111325466353704,
+   "gte_closeness_anomaly": 3.986483775966972,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1318,8 +1378,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4115,
-   "gte_anomaly_score": 1.777409608839316,
-   "gte_closeness_anomaly": 3.0764067146587513,
+   "gte_anomaly_score": 2.2723607103509433,
+   "gte_closeness_anomaly": 3.788632119577892,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1329,8 +1389,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4119,
-   "gte_anomaly_score": 1.7610897970955048,
-   "gte_closeness_anomaly": 3.1164313294323396,
+   "gte_anomaly_score": 2.2551243558838117,
+   "gte_closeness_anomaly": 3.8336156175646336,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1340,8 +1400,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4121,
-   "gte_anomaly_score": 1.7764206435737944,
-   "gte_closeness_anomaly": 2.9873826022900074,
+   "gte_anomaly_score": 2.2498379462082982,
+   "gte_closeness_anomaly": 3.764758302064794,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1351,8 +1411,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.412,
-   "gte_anomaly_score": 1.7731775519172186,
-   "gte_closeness_anomaly": 3.011546600917307,
+   "gte_anomaly_score": 2.248779348582437,
+   "gte_closeness_anomaly": 3.782271469576474,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1362,8 +1422,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4122,
-   "gte_anomaly_score": 1.7738985460059615,
-   "gte_closeness_anomaly": 2.9749364672286127,
+   "gte_anomaly_score": 2.256590972204009,
+   "gte_closeness_anomaly": 3.747892061460027,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1373,8 +1433,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4122,
-   "gte_anomaly_score": 1.7738985460059615,
-   "gte_closeness_anomaly": 2.9749364672286127,
+   "gte_anomaly_score": 2.256590972204009,
+   "gte_closeness_anomaly": 3.747892061460027,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1384,8 +1444,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4149,
-   "gte_anomaly_score": 1.7171337669880715,
-   "gte_closeness_anomaly": 2.8962342792945863,
+   "gte_anomaly_score": 2.0107244652943637,
+   "gte_closeness_anomaly": 4.012661805092317,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1395,8 +1455,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4151,
-   "gte_anomaly_score": 1.7489797784391607,
-   "gte_closeness_anomaly": 2.8824976388039296,
+   "gte_anomaly_score": 2.0366489149167566,
+   "gte_closeness_anomaly": 3.9816093236296424,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1406,8 +1466,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4156,
-   "gte_anomaly_score": 1.711895946217708,
-   "gte_closeness_anomaly": 2.8998873759206623,
+   "gte_anomaly_score": 2.003748795831244,
+   "gte_closeness_anomaly": 4.0229217024071735,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1417,8 +1477,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4157,
-   "gte_anomaly_score": 1.7439792536474366,
-   "gte_closeness_anomaly": 2.888091291435293,
+   "gte_anomaly_score": 2.029191833624712,
+   "gte_closeness_anomaly": 3.994080115080373,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1428,8 +1488,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4166,
-   "gte_anomaly_score": 1.7080062228576347,
-   "gte_closeness_anomaly": 2.8981525352996043,
+   "gte_anomaly_score": 1.9958626646855946,
+   "gte_closeness_anomaly": 4.027325116812288,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1439,8 +1499,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4169,
-   "gte_anomaly_score": 1.74473396645363,
-   "gte_closeness_anomaly": 2.874612201763815,
+   "gte_anomaly_score": 2.023661944370381,
+   "gte_closeness_anomaly": 3.985020267075059,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1450,8 +1510,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4176,
-   "gte_anomaly_score": 1.6977084293307256,
-   "gte_closeness_anomaly": 2.8901899182739808,
+   "gte_anomaly_score": 1.976770467411397,
+   "gte_closeness_anomaly": 4.0366532261653685,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1461,8 +1521,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4177,
-   "gte_anomaly_score": 1.7346446155237711,
-   "gte_closeness_anomaly": 2.8745859896415324,
+   "gte_anomaly_score": 2.002303014251582,
+   "gte_closeness_anomaly": 4.006307681634351,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1472,8 +1532,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4179,
-   "gte_anomaly_score": 1.6822270575254479,
-   "gte_closeness_anomaly": 2.9123235556969918,
+   "gte_anomaly_score": 1.9514035138105927,
+   "gte_closeness_anomaly": 4.082815470764787,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1483,8 +1543,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4179,
-   "gte_anomaly_score": 1.6822270575254479,
-   "gte_closeness_anomaly": 2.9123235556969918,
+   "gte_anomaly_score": 1.9514035138105927,
+   "gte_closeness_anomaly": 4.082815470764787,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1494,8 +1554,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4178,
-   "gte_anomaly_score": 1.6224395285969162,
-   "gte_closeness_anomaly": 2.9922790253824423,
+   "gte_anomaly_score": 1.9037779269379023,
+   "gte_closeness_anomaly": 4.167280922448464,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1505,8 +1565,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4177,
-   "gte_anomaly_score": 1.6676049518614848,
-   "gte_closeness_anomaly": 2.959733818938075,
+   "gte_anomaly_score": 1.9345602025681246,
+   "gte_closeness_anomaly": 4.123659755045992,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1516,8 +1576,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4174,
-   "gte_anomaly_score": 1.6938072800529205,
-   "gte_closeness_anomaly": 2.960930460257395,
+   "gte_anomaly_score": 1.953076673079756,
+   "gte_closeness_anomaly": 4.113852066532224,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1527,8 +1587,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4173,
-   "gte_anomaly_score": 1.6946126556281549,
-   "gte_closeness_anomaly": 2.959923101034519,
+   "gte_anomaly_score": 1.954802150476603,
+   "gte_closeness_anomaly": 4.111151987474381,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1538,8 +1598,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.417,
-   "gte_anomaly_score": 1.6813668218127595,
-   "gte_closeness_anomaly": 2.995635939591888,
+   "gte_anomaly_score": 1.9429864506812116,
+   "gte_closeness_anomaly": 4.138725624107769,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1549,8 +1609,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.417,
-   "gte_anomaly_score": 1.7093630849841472,
-   "gte_closeness_anomaly": 2.990476664934119,
+   "gte_anomaly_score": 1.9578472928625257,
+   "gte_closeness_anomaly": 4.1305022023254665,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1560,8 +1620,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4168,
-   "gte_anomaly_score": 1.6657347749496179,
-   "gte_closeness_anomaly": 3.028609884389759,
+   "gte_anomaly_score": 1.9320550808775383,
+   "gte_closeness_anomaly": 4.166779667753083,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1571,8 +1631,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4168,
-   "gte_anomaly_score": 1.6657347749496179,
-   "gte_closeness_anomaly": 3.028609884389759,
+   "gte_anomaly_score": 1.9320550808775383,
+   "gte_closeness_anomaly": 4.166779667753083,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1582,8 +1642,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.417,
-   "gte_anomaly_score": 1.6980966052112796,
-   "gte_closeness_anomaly": 3.042910481593539,
+   "gte_anomaly_score": 1.9494180777568195,
+   "gte_closeness_anomaly": 4.187540006112792,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1593,8 +1653,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.417,
-   "gte_anomaly_score": 1.6980966052112796,
-   "gte_closeness_anomaly": 3.042910481593539,
+   "gte_anomaly_score": 1.9494180777568195,
+   "gte_closeness_anomaly": 4.187540006112792,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1604,8 +1664,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.418,
-   "gte_anomaly_score": 1.7141338743193633,
-   "gte_closeness_anomaly": 2.9886367453451848,
+   "gte_anomaly_score": 1.9623998157782185,
+   "gte_closeness_anomaly": 4.127250301644152,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1615,8 +1675,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4174,
-   "gte_anomaly_score": 1.6916783135046713,
-   "gte_closeness_anomaly": 3.053702723196897,
+   "gte_anomaly_score": 1.9411809176092636,
+   "gte_closeness_anomaly": 4.199667052939693,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1626,8 +1686,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4178,
-   "gte_anomaly_score": 1.6846717043229027,
-   "gte_closeness_anomaly": 3.061044841985077,
+   "gte_anomaly_score": 1.9326004681665057,
+   "gte_closeness_anomaly": 4.211771053764467,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1637,8 +1697,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4179,
-   "gte_anomaly_score": 1.686088097586934,
-   "gte_closeness_anomaly": 3.056547949195333,
+   "gte_anomaly_score": 1.9329694272200548,
+   "gte_closeness_anomaly": 4.207697726125775,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1648,8 +1708,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4186,
-   "gte_anomaly_score": 1.6963841371143673,
-   "gte_closeness_anomaly": 3.0110167988495116,
+   "gte_anomaly_score": 1.9409291249402079,
+   "gte_closeness_anomaly": 4.161588357879026,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1659,8 +1719,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.418,
-   "gte_anomaly_score": 1.6840295485733456,
-   "gte_closeness_anomaly": 3.054490811963665,
+   "gte_anomaly_score": 1.9321870452436771,
+   "gte_closeness_anomaly": 4.207832114293525,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1670,8 +1730,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4179,
-   "gte_anomaly_score": 1.6825856257530483,
-   "gte_closeness_anomaly": 3.05278496288622,
+   "gte_anomaly_score": 1.9359916205492582,
+   "gte_closeness_anomaly": 4.21138040157657,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1681,8 +1741,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4177,
-   "gte_anomaly_score": 1.679271233880613,
-   "gte_closeness_anomaly": 3.0631382586860725,
+   "gte_anomaly_score": 1.934869817269502,
+   "gte_closeness_anomaly": 4.2211988742908035,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1692,8 +1752,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4167,
-   "gte_anomaly_score": 1.6737867622922369,
-   "gte_closeness_anomaly": 3.0883220225142916,
+   "gte_anomaly_score": 1.9393063910212827,
+   "gte_closeness_anomaly": 4.243709692589208,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1703,8 +1763,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4177,
-   "gte_anomaly_score": 1.656292283646261,
-   "gte_closeness_anomaly": 3.0615881359623116,
+   "gte_anomaly_score": 1.9363555548173979,
+   "gte_closeness_anomaly": 4.271811293884118,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1714,8 +1774,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4176,
-   "gte_anomaly_score": 1.6547020875036658,
-   "gte_closeness_anomaly": 3.0663881218320923,
+   "gte_anomaly_score": 1.9350371616258497,
+   "gte_closeness_anomaly": 4.276861355896468,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1725,8 +1785,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4182,
-   "gte_anomaly_score": 1.6447557480194266,
-   "gte_closeness_anomaly": 3.07479695729592,
+   "gte_anomaly_score": 1.9254509991792195,
+   "gte_closeness_anomaly": 4.300740431069924,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1736,8 +1796,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4182,
-   "gte_anomaly_score": 1.6447557480194266,
-   "gte_closeness_anomaly": 3.07479695729592,
+   "gte_anomaly_score": 1.9254509991792195,
+   "gte_closeness_anomaly": 4.300740431069924,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1747,8 +1807,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4184,
-   "gte_anomaly_score": 1.641314990145856,
-   "gte_closeness_anomaly": 3.078719280433858,
+   "gte_anomaly_score": 1.9209183920451889,
+   "gte_closeness_anomaly": 4.3097172857149575,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1758,8 +1818,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4186,
-   "gte_anomaly_score": 1.6420914498085968,
-   "gte_closeness_anomaly": 3.0742674925456486,
+   "gte_anomaly_score": 1.9208449768007945,
+   "gte_closeness_anomaly": 4.306226434982198,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1769,8 +1829,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4189,
-   "gte_anomaly_score": 1.6439423490469283,
-   "gte_closeness_anomaly": 3.065400716836107,
+   "gte_anomaly_score": 1.920342276493094,
+   "gte_closeness_anomaly": 4.300574493684789,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1780,8 +1840,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.419,
-   "gte_anomaly_score": 1.6447860340481855,
-   "gte_closeness_anomaly": 3.061053476043673,
+   "gte_anomaly_score": 1.9203481265421256,
+   "gte_closeness_anomaly": 4.297157913844545,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1791,8 +1851,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4195,
-   "gte_anomaly_score": 1.5827159237182236,
-   "gte_closeness_anomaly": 3.0450151764445166,
+   "gte_anomaly_score": 1.8943102282104682,
+   "gte_closeness_anomaly": 4.285116779557476,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1802,8 +1862,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4195,
-   "gte_anomaly_score": 1.6162080546484747,
-   "gte_closeness_anomaly": 3.0390777536678724,
+   "gte_anomaly_score": 1.9088537446208367,
+   "gte_closeness_anomaly": 4.278440274689313,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1813,8 +1873,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4198,
-   "gte_anomaly_score": 1.613736490289163,
-   "gte_closeness_anomaly": 3.035219124347909,
+   "gte_anomaly_score": 1.9063253676610428,
+   "gte_closeness_anomaly": 4.277640119204479,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1824,8 +1884,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4197,
-   "gte_anomaly_score": 1.6134072764785257,
-   "gte_closeness_anomaly": 3.037894891321882,
+   "gte_anomaly_score": 1.9062556476436954,
+   "gte_closeness_anomaly": 4.279933942333121,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1835,8 +1895,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4197,
-   "gte_anomaly_score": 1.5680618825968047,
-   "gte_closeness_anomaly": 3.077579543747759,
+   "gte_anomaly_score": 1.8637968649068708,
+   "gte_closeness_anomaly": 4.343010325617479,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1846,8 +1906,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4199,
-   "gte_anomaly_score": 1.5719794966205716,
-   "gte_closeness_anomaly": 3.0616267008517806,
+   "gte_anomaly_score": 1.866736350401142,
+   "gte_closeness_anomaly": 4.326784203355734,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1857,8 +1917,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4265,
-   "gte_anomaly_score": 1.5086743910621088,
-   "gte_closeness_anomaly": 3.333037389133872,
+   "gte_anomaly_score": 1.7803399891431704,
+   "gte_closeness_anomaly": 4.63582308673878,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1868,8 +1928,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4265,
-   "gte_anomaly_score": 1.5098093000851955,
-   "gte_closeness_anomaly": 3.326804554506821,
+   "gte_anomaly_score": 1.7814734865587953,
+   "gte_closeness_anomaly": 4.628813516427435,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1879,8 +1939,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4544,
-   "gte_anomaly_score": 1.437489550751842,
-   "gte_closeness_anomaly": 3.322840212548518,
+   "gte_anomaly_score": 1.6187217370691627,
+   "gte_closeness_anomaly": 4.778908358743515,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1890,8 +1950,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4545,
-   "gte_anomaly_score": 1.4358308403344247,
-   "gte_closeness_anomaly": 3.332393834377599,
+   "gte_anomaly_score": 1.6183513764595832,
+   "gte_closeness_anomaly": 4.7891605382249836,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1901,8 +1961,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4548,
-   "gte_anomaly_score": 1.3080173754743725,
-   "gte_closeness_anomaly": 3.5450425359685696,
+   "gte_anomaly_score": 1.493787017577953,
+   "gte_closeness_anomaly": 5.153113764513052,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1912,8 +1972,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4549,
-   "gte_anomaly_score": 1.2871903278212955,
-   "gte_closeness_anomaly": 3.5507986403753202,
+   "gte_anomaly_score": 1.4817267940936751,
+   "gte_closeness_anomaly": 5.15574006508141,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1923,8 +1983,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4538,
-   "gte_anomaly_score": 1.2393836619934306,
-   "gte_closeness_anomaly": 3.800629003292859,
+   "gte_anomaly_score": 1.43453417517711,
+   "gte_closeness_anomaly": 5.491863942127152,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1934,8 +1994,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4538,
-   "gte_anomaly_score": 1.2406650005819764,
-   "gte_closeness_anomaly": 3.7927450284018933,
+   "gte_anomaly_score": 1.4354546277261915,
+   "gte_closeness_anomaly": 5.4817743100199525,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1945,8 +2005,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4374,
-   "gte_anomaly_score": 1.2164563547071396,
-   "gte_closeness_anomaly": 3.7370075309622437,
+   "gte_anomaly_score": 1.4322863571484827,
+   "gte_closeness_anomaly": 5.346343909820462,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1956,8 +2016,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4374,
-   "gte_anomaly_score": 1.2342283635648952,
-   "gte_closeness_anomaly": 3.748950597330025,
+   "gte_anomaly_score": 1.4424951429674164,
+   "gte_closeness_anomaly": 5.365578016937418,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1967,8 +2027,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4214,
-   "gte_anomaly_score": 1.1896092019046358,
-   "gte_closeness_anomaly": 3.85363703070182,
+   "gte_anomaly_score": 1.4206312566389205,
+   "gte_closeness_anomaly": 5.396678259538041,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1978,8 +2038,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4215,
-   "gte_anomaly_score": 1.187911119346722,
-   "gte_closeness_anomaly": 3.850459246041867,
+   "gte_anomaly_score": 1.4192489671948054,
+   "gte_closeness_anomaly": 5.395161233095467,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -1989,8 +2049,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4259,
-   "gte_anomaly_score": 1.3877390290812994,
-   "gte_closeness_anomaly": 2.101297792396953,
+   "gte_anomaly_score": 1.6268023056024608,
+   "gte_closeness_anomaly": 3.120266784293043,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -2000,8 +2060,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4259,
-   "gte_anomaly_score": 1.3877390290812994,
-   "gte_closeness_anomaly": 2.101297792396953,
+   "gte_anomaly_score": 1.6268023056024608,
+   "gte_closeness_anomaly": 3.120266784293043,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -2011,8 +2071,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4056,
-   "gte_anomaly_score": 1.6253750744636357,
-   "gte_closeness_anomaly": 1.7089153448700205,
+   "gte_anomaly_score": 1.6533284242723716,
+   "gte_closeness_anomaly": 2.6480985141277578,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -2022,8 +2082,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.4056,
-   "gte_anomaly_score": 1.6214513924058425,
-   "gte_closeness_anomaly": 1.712517919285876,
+   "gte_anomaly_score": 1.6495529977753833,
+   "gte_closeness_anomaly": 2.6549629905178573,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -2033,8 +2093,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3868,
-   "gte_anomaly_score": 1.6664393393955574,
-   "gte_closeness_anomaly": 1.5861340131197388,
+   "gte_anomaly_score": 1.5446657021214003,
+   "gte_closeness_anomaly": 2.5068317463526872,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -2044,8 +2104,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3868,
-   "gte_anomaly_score": 1.6645872413492797,
-   "gte_closeness_anomaly": 1.5881097776526043,
+   "gte_anomaly_score": 1.5433941755635863,
+   "gte_closeness_anomaly": 2.5096732788587794,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -2055,8 +2115,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3884,
-   "gte_anomaly_score": 1.5164315331315799,
-   "gte_closeness_anomaly": 1.645770313817905,
+   "gte_anomaly_score": 1.5080365047676971,
+   "gte_closeness_anomaly": 2.582957479070787,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -2066,8 +2126,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3883,
-   "gte_anomaly_score": 1.514213464300456,
-   "gte_closeness_anomaly": 1.648630288057371,
+   "gte_anomaly_score": 1.5057964163500883,
+   "gte_closeness_anomaly": 2.5868591709878004,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -2077,8 +2137,8 @@
    "max": 29.0,
    "label": 1,
    "engine_anomaly": 0.3899,
-   "gte_anomaly_score": 1.4437231918208648,
-   "gte_closeness_anomaly": 1.7144384018655026,
+   "gte_anomaly_score": 1.5075013709306284,
+   "gte_closeness_anomaly": 2.6563946533570566,
    "pipeline_alert": 1,
    "threshold_alert": 0
   },
@@ -2088,8 +2148,8 @@
    "max": 26.0,
    "label": 0,
    "engine_anomaly": 0.3022,
-   "gte_anomaly_score": 0.5636221083671937,
-   "gte_closeness_anomaly": 5.024296892733929,
+   "gte_anomaly_score": 0.9475083243208963,
+   "gte_closeness_anomaly": 6.733285281408196,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2099,8 +2159,8 @@
    "max": 26.0,
    "label": 0,
    "engine_anomaly": 0.3022,
-   "gte_anomaly_score": 0.5636221083671937,
-   "gte_closeness_anomaly": 5.024296892733929,
+   "gte_anomaly_score": 0.9475083243208963,
+   "gte_closeness_anomaly": 6.733285281408196,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2110,8 +2170,8 @@
    "max": 26.0,
    "label": 0,
    "engine_anomaly": 0.2841,
-   "gte_anomaly_score": 0.5824548386697963,
-   "gte_closeness_anomaly": 4.8602558596440915,
+   "gte_anomaly_score": 0.9553133095409041,
+   "gte_closeness_anomaly": 6.6779300522200185,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2121,8 +2181,8 @@
    "max": 26.0,
    "label": 0,
    "engine_anomaly": 0.2841,
-   "gte_anomaly_score": 0.5824548386697963,
-   "gte_closeness_anomaly": 4.8602558596440915,
+   "gte_anomaly_score": 0.9553133095409041,
+   "gte_closeness_anomaly": 6.6779300522200185,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2132,12 +2192,14 @@
    "max": 29.0,
    "label": 0,
    "engine_anomaly": 0.291,
-   "gte_anomaly_score": 0.6191609036401862,
-   "gte_closeness_anomaly": 5.039071313626825,
+   "gte_anomaly_score": 0.9795749872273176,
+   "gte_closeness_anomaly": 6.953986554244513,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows an extreme",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "a798a6aceee97abe8b7b24082ddcc4dd6b8007994ee80789c1a71cd50a550083"
   },
   {
    "time": "geomag_dst_20260923_192420",
@@ -2145,8 +2207,8 @@
    "max": 28.0,
    "label": 0,
    "engine_anomaly": 0.2868,
-   "gte_anomaly_score": 0.6096227321209686,
-   "gte_closeness_anomaly": 4.982714794696677,
+   "gte_anomaly_score": 0.9707489834862969,
+   "gte_closeness_anomaly": 6.882918278730625,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2156,12 +2218,14 @@
    "max": 28.0,
    "label": 0,
    "engine_anomaly": 0.2721,
-   "gte_anomaly_score": 0.6197958607770725,
-   "gte_closeness_anomaly": 5.163133661591961,
+   "gte_anomaly_score": 0.9651603401471479,
+   "gte_closeness_anomaly": 7.2011568082894994,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows an extreme",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "5898d85fb641455a2b4354c39217f4576fc838a8f80f41fdd5822a83a1af1f96"
   },
   {
    "time": "geomag_dst_20260923_202445",
@@ -2169,12 +2233,14 @@
    "max": 28.0,
    "label": 0,
    "engine_anomaly": 0.2731,
-   "gte_anomaly_score": 0.6162763690844567,
-   "gte_closeness_anomaly": 5.186693887938043,
+   "gte_anomaly_score": 0.9573310921430236,
+   "gte_closeness_anomaly": 7.223337512114012,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows an extreme",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "8d07342a83b1f93965fd94575d6e4da442371bea9163b558a7d01029396de897"
   },
   {
    "time": "geomag_dst_20260923_205452",
@@ -2182,12 +2248,14 @@
    "max": 28.0,
    "label": 0,
    "engine_anomaly": 0.2626,
-   "gte_anomaly_score": 0.6209290010714078,
-   "gte_closeness_anomaly": 5.777611225425497,
+   "gte_anomaly_score": 0.9353721991983701,
+   "gte_closeness_anomaly": 7.868485969680049,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this window of 100 recent",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "e64bb5bec850fa3a895b0216e5aa632b77044b09f94fc67357dcf40eb59396cf"
   },
   {
    "time": "geomag_dst_20260923_212505",
@@ -2195,12 +2263,14 @@
    "max": 29.0,
    "label": 0,
    "engine_anomaly": 0.2696,
-   "gte_anomaly_score": 0.6247502723817725,
-   "gte_closeness_anomaly": 5.743886704147143,
+   "gte_anomaly_score": 0.9441484737277334,
+   "gte_closeness_anomaly": 7.849366461568934,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows an extreme",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "c562a4cd72f98176c23e55286f03a9ace1f08af3bd8f83decd191ab8c31c3fb5"
   },
   {
    "time": "geomag_dst_20260923_215508",
@@ -2208,8 +2278,8 @@
    "max": 31.0,
    "label": 0,
    "engine_anomaly": 0.2733,
-   "gte_anomaly_score": 0.6277219057988278,
-   "gte_closeness_anomaly": 5.749592069141816,
+   "gte_anomaly_score": 0.9459229719054244,
+   "gte_closeness_anomaly": 7.888513429668437,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2219,12 +2289,14 @@
    "max": 31.0,
    "label": 0,
    "engine_anomaly": 0.2742,
-   "gte_anomaly_score": 0.6273726489736767,
-   "gte_closeness_anomaly": 5.711401958972532,
+   "gte_anomaly_score": 0.9494099982921271,
+   "gte_closeness_anomaly": 7.855911966022717,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows an extreme",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "cf987ffd001a6fe511f3a23ebe0a0c2e2853e03438a8ebe52a9e082784aac78f"
   },
   {
    "time": "geomag_dst_20260923_225536",
@@ -2232,12 +2304,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2558,
-   "gte_anomaly_score": 0.6689083718227467,
-   "gte_closeness_anomaly": 5.807459102440252,
+   "gte_anomaly_score": 0.9662735061574291,
+   "gte_closeness_anomaly": 8.250445249063489,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows an extreme",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "a84e355740bca364ed30898e5bb9dc942cb86229a5481ac85187d24210a9d4d8"
   },
   {
    "time": "geomag_dst_20260923_232551",
@@ -2245,8 +2319,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2573,
-   "gte_anomaly_score": 0.6706346173796353,
-   "gte_closeness_anomaly": 5.80189107350368,
+   "gte_anomaly_score": 0.9681326001847683,
+   "gte_closeness_anomaly": 8.230935604074578,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2256,8 +2330,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2554,
-   "gte_anomaly_score": 0.6866982284820139,
-   "gte_closeness_anomaly": 5.862845788903601,
+   "gte_anomaly_score": 0.9731927197522022,
+   "gte_closeness_anomaly": 8.44539174273331,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2267,12 +2341,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2554,
-   "gte_anomaly_score": 0.6866982284820139,
-   "gte_closeness_anomaly": 5.862845788903601,
+   "gte_anomaly_score": 0.9731927197522022,
+   "gte_closeness_anomaly": 8.44539174273331,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, it appears that there are several extreme events",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "944f0e9726add6e970ef43f7b09319e4a8db76a0a90208ecb14cf1378a3300ec"
   },
   {
    "time": "geomag_dst_20260924_005610",
@@ -2280,8 +2356,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2552,
-   "gte_anomaly_score": 0.6772624554036201,
-   "gte_closeness_anomaly": 5.87996530717331,
+   "gte_anomaly_score": 0.9662272860386563,
+   "gte_closeness_anomaly": 8.448753752502782,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2291,8 +2367,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2534,
-   "gte_anomaly_score": 0.7032249062093392,
-   "gte_closeness_anomaly": 5.972945790777402,
+   "gte_anomaly_score": 0.9758264753409753,
+   "gte_closeness_anomaly": 8.666664897395298,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2302,8 +2378,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.245,
-   "gte_anomaly_score": 0.6935453235466482,
-   "gte_closeness_anomaly": 5.950040145264287,
+   "gte_anomaly_score": 0.9653924434381785,
+   "gte_closeness_anomaly": 8.675062320468305,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2313,12 +2389,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2444,
-   "gte_anomaly_score": 0.6946889333044052,
-   "gte_closeness_anomaly": 6.020396662986185,
+   "gte_anomaly_score": 0.9631380767528996,
+   "gte_closeness_anomaly": 8.746429119015284,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, it appears that this window includes a significant",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "72a7050a5dfb079dc75af5a4fa7b678203e5197d620807d50f92fd72ff66f7c1"
   },
   {
    "time": "geomag_dst_20260924_025636",
@@ -2326,8 +2404,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2418,
-   "gte_anomaly_score": 0.6890674735238009,
-   "gte_closeness_anomaly": 6.033579022779551,
+   "gte_anomaly_score": 0.9562630025303641,
+   "gte_closeness_anomaly": 8.734341240488305,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2337,8 +2415,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2415,
-   "gte_anomaly_score": 0.7192337037740096,
-   "gte_closeness_anomaly": 6.103609858830895,
+   "gte_anomaly_score": 0.970132216871726,
+   "gte_closeness_anomaly": 8.961619337780693,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2348,8 +2426,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2411,
-   "gte_anomaly_score": 0.6769563680907161,
-   "gte_closeness_anomaly": 6.123651367656444,
+   "gte_anomaly_score": 0.9440319679984466,
+   "gte_closeness_anomaly": 8.809852090204352,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2359,8 +2437,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.241,
-   "gte_anomaly_score": 0.6766373386294033,
-   "gte_closeness_anomaly": 6.1252754799720375,
+   "gte_anomaly_score": 0.9436765440138658,
+   "gte_closeness_anomaly": 8.8125897432242,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2370,8 +2448,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3397,
-   "gte_anomaly_score": 0.8111238755453092,
-   "gte_closeness_anomaly": 6.255912834880533,
+   "gte_anomaly_score": 1.043055608341806,
+   "gte_closeness_anomaly": 8.996652256641175,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2381,8 +2459,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3238,
-   "gte_anomaly_score": 0.7813561506068136,
-   "gte_closeness_anomaly": 6.035725991757644,
+   "gte_anomaly_score": 1.016548082327852,
+   "gte_closeness_anomaly": 8.738762676981016,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2392,8 +2470,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3223,
-   "gte_anomaly_score": 0.7399722585571893,
-   "gte_closeness_anomaly": 5.790549699578778,
+   "gte_anomaly_score": 0.9821461617078538,
+   "gte_closeness_anomaly": 8.311895972974535,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2403,12 +2481,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3168,
-   "gte_anomaly_score": 0.7369374896576529,
-   "gte_closeness_anomaly": 5.777402276400226,
+   "gte_anomaly_score": 0.978662775963063,
+   "gte_closeness_anomaly": 8.308186077516078,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, the provided window of"
+   "llm_raw": " Yes, the provided window of 100 recent dst readings shows an",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "bc0dced40c5d82e554dbbebdbe9ab7cd76b15a7007596f02ff13f503daec3a0c"
   },
   {
    "time": "geomag_dst_20260924_154438",
@@ -2416,12 +2496,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3158,
-   "gte_anomaly_score": 0.7829137414084835,
-   "gte_closeness_anomaly": 5.382687819927953,
+   "gte_anomaly_score": 1.0276369048000806,
+   "gte_closeness_anomaly": 8.039422903581059,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows an extreme",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "f4f8fb03be85eb8f25d5f60f5010d81fbf9ab2603f9a50630b8d24c21d86527a"
   },
   {
    "time": "geomag_dst_20260924_161447",
@@ -2429,8 +2511,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3158,
-   "gte_anomaly_score": 0.7829137414084835,
-   "gte_closeness_anomaly": 5.382687819927953,
+   "gte_anomaly_score": 1.0276369048000806,
+   "gte_closeness_anomaly": 8.039422903581059,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2440,12 +2522,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3082,
-   "gte_anomaly_score": 0.7947869681979541,
-   "gte_closeness_anomaly": 5.283473273757589,
+   "gte_anomaly_score": 1.0332194039859652,
+   "gte_closeness_anomaly": 7.954629848377541,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, the given window of"
+   "llm_raw": " Yes, the given window of 100 recent dst readings shows an",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "9e58bdeeb1376c71862512f8f9b62b079ddfd5cd2370f2d99743f2600f0df537"
   },
   {
    "time": "geomag_dst_20260924_171516",
@@ -2453,8 +2537,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3095,
-   "gte_anomaly_score": 0.8291671024351379,
-   "gte_closeness_anomaly": 5.425827427279504,
+   "gte_anomaly_score": 1.0404983355366777,
+   "gte_closeness_anomaly": 8.305591677169712,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2464,8 +2548,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3281,
-   "gte_anomaly_score": 0.8620515833978365,
-   "gte_closeness_anomaly": 5.584989189247466,
+   "gte_anomaly_score": 1.067408736631529,
+   "gte_closeness_anomaly": 8.51785687825711,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2475,8 +2559,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3281,
-   "gte_anomaly_score": 0.8620515833978365,
-   "gte_closeness_anomaly": 5.584989189247466,
+   "gte_anomaly_score": 1.067408736631529,
+   "gte_closeness_anomaly": 8.51785687825711,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2486,8 +2570,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.322,
-   "gte_anomaly_score": 0.8995735295513816,
-   "gte_closeness_anomaly": 5.665798850749209,
+   "gte_anomaly_score": 1.079934858291891,
+   "gte_closeness_anomaly": 8.761487707211057,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2497,8 +2581,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.322,
-   "gte_anomaly_score": 0.9008310615773719,
-   "gte_closeness_anomaly": 5.6642147086625725,
+   "gte_anomaly_score": 1.0801427532236143,
+   "gte_closeness_anomaly": 8.762110229499353,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2508,8 +2592,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3167,
-   "gte_anomaly_score": 0.8669408957670194,
-   "gte_closeness_anomaly": 5.410191220113975,
+   "gte_anomaly_score": 1.0456468809989743,
+   "gte_closeness_anomaly": 8.342812388462686,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2519,8 +2603,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3166,
-   "gte_anomaly_score": 0.8628137757172304,
-   "gte_closeness_anomaly": 5.4330757753962375,
+   "gte_anomaly_score": 1.0453271593983702,
+   "gte_closeness_anomaly": 8.341129878400151,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2530,8 +2614,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3121,
-   "gte_anomaly_score": 0.8763128241110593,
-   "gte_closeness_anomaly": 6.000488072067894,
+   "gte_anomaly_score": 1.0419802144532508,
+   "gte_closeness_anomaly": 8.961254584837388,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2541,8 +2625,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3121,
-   "gte_anomaly_score": 0.8763128241110593,
-   "gte_closeness_anomaly": 6.000488072067894,
+   "gte_anomaly_score": 1.0419802144532508,
+   "gte_closeness_anomaly": 8.961254584837388,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2552,8 +2636,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3081,
-   "gte_anomaly_score": 0.8988483477659462,
-   "gte_closeness_anomaly": 6.121313754074433,
+   "gte_anomaly_score": 1.0530596848002773,
+   "gte_closeness_anomaly": 9.203546359841145,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2563,12 +2647,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.308,
-   "gte_anomaly_score": 0.8994473769847633,
-   "gte_closeness_anomaly": 6.121288674478618,
+   "gte_anomaly_score": 1.0532420945911452,
+   "gte_closeness_anomaly": 9.204053843327518,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows an extreme",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "f359fd2b7f3d3bd3d1616de25782910116e1a90c49876c9d3794f4be9234048b"
   },
   {
    "time": "geomag_dst_20260924_224706",
@@ -2576,8 +2662,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3046,
-   "gte_anomaly_score": 0.923447745824372,
-   "gte_closeness_anomaly": 6.227369942352297,
+   "gte_anomaly_score": 1.0651531157769387,
+   "gte_closeness_anomaly": 9.437318478271667,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2587,8 +2673,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3045,
-   "gte_anomaly_score": 0.9241232088611001,
-   "gte_closeness_anomaly": 6.226560629489055,
+   "gte_anomaly_score": 1.0654542252621724,
+   "gte_closeness_anomaly": 9.436106480356525,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2598,8 +2684,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3015,
-   "gte_anomaly_score": 0.9534430472282868,
-   "gte_closeness_anomaly": 6.283099392041208,
+   "gte_anomaly_score": 1.0818225357141966,
+   "gte_closeness_anomaly": 9.631631094471924,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2609,8 +2695,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3014,
-   "gte_anomaly_score": 0.9478265520735102,
-   "gte_closeness_anomaly": 6.314764813598685,
+   "gte_anomaly_score": 1.0787245201130684,
+   "gte_closeness_anomaly": 9.638110239756177,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2620,12 +2706,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3093,
-   "gte_anomaly_score": 0.921082402836573,
-   "gte_closeness_anomaly": 6.088570795557475,
+   "gte_anomaly_score": 1.0687921661388284,
+   "gte_closeness_anomaly": 9.13381495294293,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this appears to be an extreme event for",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "d6d69d16ff959adeef446cb09b3881da72a58aaa10c8a7999f351620d0fa15bd"
   },
   {
    "time": "geomag_dst_20260925_011743",
@@ -2633,8 +2721,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2987,
-   "gte_anomaly_score": 0.9152111441023866,
-   "gte_closeness_anomaly": 6.037608999608421,
+   "gte_anomaly_score": 1.0559139057959166,
+   "gte_closeness_anomaly": 9.17182371948839,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2644,8 +2732,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2968,
-   "gte_anomaly_score": 0.8983104417386562,
-   "gte_closeness_anomaly": 5.888615759549069,
+   "gte_anomaly_score": 1.0415310702085814,
+   "gte_closeness_anomaly": 8.965960261214997,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2655,8 +2743,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2965,
-   "gte_anomaly_score": 0.8988268411647369,
-   "gte_closeness_anomaly": 5.887812342857019,
+   "gte_anomaly_score": 1.0415659734447307,
+   "gte_closeness_anomaly": 8.96551445535506,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2666,12 +2754,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2935,
-   "gte_anomaly_score": 0.9637807373196524,
-   "gte_closeness_anomaly": 5.560001817820444,
+   "gte_anomaly_score": 1.066367116146055,
+   "gte_closeness_anomaly": 8.878695702918662,
    "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this appears to be an extreme event for",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "1e36b6de01cb3afa22894e46ce99cee95f0c295f2c9b61f9be9c20aed1081156"
   },
   {
    "time": "geomag_dst_20260925_031813",
@@ -2679,8 +2769,8 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2936,
-   "gte_anomaly_score": 0.9645658807808075,
-   "gte_closeness_anomaly": 5.518511469447393,
+   "gte_anomaly_score": 1.06486887455779,
+   "gte_closeness_anomaly": 8.862501285935362,
    "pipeline_alert": 0,
    "threshold_alert": 0
   },
@@ -2690,9 +2780,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3198,
-   "gte_anomaly_score": 1.3004391931770491,
-   "gte_closeness_anomaly": 3.0129331811682,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7208463764105856,
+   "gte_closeness_anomaly": 5.148486935307519,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2701,12 +2791,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3,
-   "gte_anomaly_score": 1.4915938672170035,
-   "gte_closeness_anomaly": 2.70655674347933,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7207547080574116,
+   "gte_closeness_anomaly": 5.060906484374003,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, it appears that this is an extreme event",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "daa5bf225d5192b5a15019b87d02f284742be7a19b3ccfecce5615dabda1ee32"
   },
   {
    "time": "geomag_dst_20260925_152407",
@@ -2714,12 +2806,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2996,
-   "gte_anomaly_score": 1.4842383529022554,
-   "gte_closeness_anomaly": 2.71129016336595,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7181968293567083,
+   "gte_closeness_anomaly": 5.044736252294006,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, it appears that this is an extreme event",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "5653605fc0de8e8b745c2f7a4b5997a19c45fe994e8e30f996cda3dfedee1520"
   },
   {
    "time": "geomag_dst_20260925_155415",
@@ -2727,12 +2821,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2977,
-   "gte_anomaly_score": 1.5230296805243013,
-   "gte_closeness_anomaly": 2.696445552669514,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7216436589548743,
+   "gte_closeness_anomaly": 5.096283602793301,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this appears to be an extreme event for",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "4bad5f493927b18f88f4f22cf71acd3168c8cceea15739d0a7fff307b345f5e8"
   },
   {
    "time": "geomag_dst_20260925_162422",
@@ -2740,9 +2836,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2977,
-   "gte_anomaly_score": 1.5508383352026338,
-   "gte_closeness_anomaly": 2.609218843647497,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7197155052703774,
+   "gte_closeness_anomaly": 4.986088442225922,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2751,9 +2847,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2962,
-   "gte_anomaly_score": 1.6909243478098757,
-   "gte_closeness_anomaly": 2.317042402582846,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6918641514991366,
+   "gte_closeness_anomaly": 4.713161933034897,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2762,9 +2858,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2962,
-   "gte_anomaly_score": 1.6960080678349803,
-   "gte_closeness_anomaly": 2.290110566702889,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6923542354462692,
+   "gte_closeness_anomaly": 4.654454556195767,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2773,9 +2869,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.295,
-   "gte_anomaly_score": 1.7852207482383489,
-   "gte_closeness_anomaly": 2.1386706960787074,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6620444077052773,
+   "gte_closeness_anomaly": 4.509561297575918,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2784,9 +2880,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.295,
-   "gte_anomaly_score": 1.7873239039219135,
-   "gte_closeness_anomaly": 2.1373655344857885,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6629346418557299,
+   "gte_closeness_anomaly": 4.511534949022424,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2795,9 +2891,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.294,
-   "gte_anomaly_score": 1.8452727192924474,
-   "gte_closeness_anomaly": 2.1379184628193277,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.685462215220641,
+   "gte_closeness_anomaly": 4.63437522354105,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2806,9 +2902,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.294,
-   "gte_anomaly_score": 1.8484674603445204,
-   "gte_closeness_anomaly": 2.135412383587712,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6860560112172465,
+   "gte_closeness_anomaly": 4.636177387010474,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2817,9 +2913,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2935,
-   "gte_anomaly_score": 1.9178393753415337,
-   "gte_closeness_anomaly": 2.1171957084053794,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7091250601766622,
+   "gte_closeness_anomaly": 4.721044119931125,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2828,12 +2924,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2935,
-   "gte_anomaly_score": 1.9178393753415337,
-   "gte_closeness_anomaly": 2.1171957084053794,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7091250601766622,
+   "gte_closeness_anomaly": 4.721044119931125,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this appears to be"
+   "llm_raw": " Yes, this appears to be an extreme event for dst as it includes readings",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "4a464bfcb525bc24f54d048a15f3adf5e5a82eb08ca55769938b5b9ab675cd14"
   },
   {
    "time": "geomag_dst_20260925_205544",
@@ -2841,9 +2939,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.293,
-   "gte_anomaly_score": 1.969067567471655,
-   "gte_closeness_anomaly": 2.1278477982355497,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7299331199911355,
+   "gte_closeness_anomaly": 4.829694218369225,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2852,9 +2950,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2931,
-   "gte_anomaly_score": 1.9292312799402829,
-   "gte_closeness_anomaly": 2.1579759458160277,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7361619006950176,
+   "gte_closeness_anomaly": 4.789966777038051,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2863,9 +2961,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2926,
-   "gte_anomaly_score": 2.165557388366162,
-   "gte_closeness_anomaly": 1.9031626216205246,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7022059851721187,
+   "gte_closeness_anomaly": 4.638492508572444,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2874,12 +2972,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2925,
-   "gte_anomaly_score": 2.143728341142369,
-   "gte_closeness_anomaly": 1.9013801728905093,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6996039342312939,
+   "gte_closeness_anomaly": 4.558559816114816,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this window of"
+   "llm_raw": " Yes, this window of 100 recent dst readings shows an extreme",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "233446d889abd8e4710f8b534d6166496c0d0ad878383b57a60c9f8c8c0e14af"
   },
   {
    "time": "geomag_dst_20260925_225615",
@@ -2887,9 +2987,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2919,
-   "gte_anomaly_score": 2.233977159915606,
-   "gte_closeness_anomaly": 1.8067570074752066,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.677039307812395,
+   "gte_closeness_anomaly": 4.486137614674045,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2898,12 +2998,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2919,
-   "gte_anomaly_score": 2.21366743750006,
-   "gte_closeness_anomaly": 1.8045383253105416,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6739319083729114,
+   "gte_closeness_anomaly": 4.407026705163828,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this appears to be an extreme event for",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "769e53e6bda9dcf78b69050e1547fdab58f958a3b4a122267d4c9cc05c778565"
   },
   {
    "time": "geomag_dst_20260925_235625",
@@ -2911,9 +3013,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2915,
-   "gte_anomaly_score": 2.261490352258097,
-   "gte_closeness_anomaly": 1.7899838389621578,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6806767911657124,
+   "gte_closeness_anomaly": 4.474197003770267,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2922,12 +3024,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2915,
-   "gte_anomaly_score": 2.2721628920463623,
-   "gte_closeness_anomaly": 1.7830593488544264,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6818920459273793,
+   "gte_closeness_anomaly": 4.474857424148951,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this appears to be an extreme event for",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "43816ea0fbba7bb71fae8ca314fb3380261d62428a057ecadf010bdcc0de171e"
   },
   {
    "time": "geomag_dst_20260926_005649",
@@ -2935,9 +3039,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2941,
-   "gte_anomaly_score": 2.2946946035175437,
-   "gte_closeness_anomaly": 1.7393570619322642,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6827922211721923,
+   "gte_closeness_anomaly": 4.3918488708135515,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2946,12 +3050,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2913,
-   "gte_anomaly_score": 2.3273122653388234,
-   "gte_closeness_anomaly": 1.7164028809313376,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6667315981542373,
+   "gte_closeness_anomaly": 4.3638533952359655,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this appears to be an extreme event for",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "e5d9f09e3c7c7080208f0097ee8cef7955b4f8c9fb0206535d036a4935c1d8a2"
   },
   {
    "time": "geomag_dst_20260926_015707",
@@ -2959,9 +3065,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2912,
-   "gte_anomaly_score": 2.373284915437005,
-   "gte_closeness_anomaly": 1.675052312582985,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.659160045436572,
+   "gte_closeness_anomaly": 4.299534257188864,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2970,9 +3076,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2912,
-   "gte_anomaly_score": 2.3778798504780747,
-   "gte_closeness_anomaly": 1.672540842065598,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6597420481330714,
+   "gte_closeness_anomaly": 4.300375384349658,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2981,9 +3087,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2912,
-   "gte_anomaly_score": 2.4348193972264465,
-   "gte_closeness_anomaly": 1.652800125218865,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6790591657776515,
+   "gte_closeness_anomaly": 4.337186104391168,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -2992,9 +3098,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2911,
-   "gte_anomaly_score": 2.4369531499451846,
-   "gte_closeness_anomaly": 1.6498404163598845,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6705622106634467,
+   "gte_closeness_anomaly": 4.320232688529225,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3003,9 +3109,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2909,
-   "gte_anomaly_score": 2.4513133819461754,
-   "gte_closeness_anomaly": 1.6396406930431404,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6758564855296142,
+   "gte_closeness_anomaly": 4.254503034487978,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3014,12 +3120,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2959,
-   "gte_anomaly_score": 2.287399878367541,
-   "gte_closeness_anomaly": 1.7408126423647676,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7057270106665906,
+   "gte_closeness_anomaly": 4.187967697826673,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this appears to be"
+   "llm_raw": " Yes, this appears to be an extreme event for dst (magnetic declination",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "3ce5466b70e3162cbaf1742f7ac65c7033c67e110f69d6b82fcbadd3a7153783"
   },
   {
    "time": "geomag_dst_20260926_162132",
@@ -3027,9 +3135,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2959,
-   "gte_anomaly_score": 2.2855020011105593,
-   "gte_closeness_anomaly": 1.741502631701421,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7053239929327759,
+   "gte_closeness_anomaly": 4.1880705076412665,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3038,9 +3146,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2961,
-   "gte_anomaly_score": 2.215874153427475,
-   "gte_closeness_anomaly": 1.8084491898000608,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7006326643384746,
+   "gte_closeness_anomaly": 4.26833675917254,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3049,12 +3157,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2961,
-   "gte_anomaly_score": 2.2154529980567603,
-   "gte_closeness_anomaly": 1.8085028239342826,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7005885827554,
+   "gte_closeness_anomaly": 4.268527136217618,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, based on the provided"
+   "llm_raw": " Yes, based on the provided data, this appears to be an extreme event for",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "3fa75b664226d258694789ad7322751b3276e50b42f8987e82a7dd4a3c9f2170"
   },
   {
    "time": "geomag_dst_20260926_175157",
@@ -3062,9 +3172,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2962,
-   "gte_anomaly_score": 2.1443554613045896,
-   "gte_closeness_anomaly": 1.8531938914385715,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6978711799764251,
+   "gte_closeness_anomaly": 4.2503203619793535,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3073,9 +3183,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2963,
-   "gte_anomaly_score": 2.144433237301091,
-   "gte_closeness_anomaly": 1.8534143865563195,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6978959400210664,
+   "gte_closeness_anomaly": 4.2502006454658225,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3084,9 +3194,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2966,
-   "gte_anomaly_score": 2.119272259496802,
-   "gte_closeness_anomaly": 1.8713529478096695,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6968274135573495,
+   "gte_closeness_anomaly": 4.238409064830731,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3095,9 +3205,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2966,
-   "gte_anomaly_score": 2.119272259496802,
-   "gte_closeness_anomaly": 1.8713529478096695,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6968274135573495,
+   "gte_closeness_anomaly": 4.238409064830731,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3106,9 +3216,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2968,
-   "gte_anomaly_score": 2.062996058100466,
-   "gte_closeness_anomaly": 1.873979705573473,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.699372568704652,
+   "gte_closeness_anomaly": 4.119932346681751,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3117,9 +3227,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2969,
-   "gte_anomaly_score": 2.0665606642912757,
-   "gte_closeness_anomaly": 1.9042592620284176,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6957176235119711,
+   "gte_closeness_anomaly": 4.224306884639572,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3128,9 +3238,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2975,
-   "gte_anomaly_score": 2.0058772236032745,
-   "gte_closeness_anomaly": 1.9454689947088668,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6946292027684349,
+   "gte_closeness_anomaly": 4.216774842344063,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3139,9 +3249,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2975,
-   "gte_anomaly_score": 2.0069391380209303,
-   "gte_closeness_anomaly": 1.9449452586815983,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.694837237982663,
+   "gte_closeness_anomaly": 4.217067065026432,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3150,12 +3260,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2982,
-   "gte_anomaly_score": 1.9560186642428423,
-   "gte_closeness_anomaly": 1.9874257425929343,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6950737901830257,
+   "gte_closeness_anomaly": 4.221463519388015,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this appears to be"
+   "llm_raw": " Yes, this appears to be an extreme event for dst (magnetic declination",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "e18ef02a6494ecb0e982add6779da5b52a5b704b79df8a0c194f5b1511193691"
   },
   {
    "time": "geomag_dst_20260926_222325",
@@ -3163,9 +3275,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2982,
-   "gte_anomaly_score": 1.9557868985040312,
-   "gte_closeness_anomaly": 1.9546902533895576,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7028092072175478,
+   "gte_closeness_anomaly": 4.121720492132223,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3174,9 +3286,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2988,
-   "gte_anomaly_score": 1.9347564484588253,
-   "gte_closeness_anomaly": 2.01140160522029,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6967535327234723,
+   "gte_closeness_anomaly": 4.23036235253333,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3185,9 +3297,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2988,
-   "gte_anomaly_score": 1.9347564484588253,
-   "gte_closeness_anomaly": 2.01140160522029,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6967535327234723,
+   "gte_closeness_anomaly": 4.23036235253333,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3196,9 +3308,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2992,
-   "gte_anomaly_score": 1.8874905286130832,
-   "gte_closeness_anomaly": 2.054493546002272,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6956017007240294,
+   "gte_closeness_anomaly": 4.234808347115826,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3207,9 +3319,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2993,
-   "gte_anomaly_score": 1.8892306759240598,
-   "gte_closeness_anomaly": 2.054015848112117,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6961399631017481,
+   "gte_closeness_anomaly": 4.236231403927297,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3218,9 +3330,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3001,
-   "gte_anomaly_score": 1.8170289281818877,
-   "gte_closeness_anomaly": 2.1265602804455446,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6913597515040244,
+   "gte_closeness_anomaly": 4.248626155525531,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3229,9 +3341,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.2999,
-   "gte_anomaly_score": 1.810097854298967,
-   "gte_closeness_anomaly": 2.130468654535881,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6906292149671274,
+   "gte_closeness_anomaly": 4.246340843956988,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3240,9 +3352,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3003,
-   "gte_anomaly_score": 1.7339337684889593,
-   "gte_closeness_anomaly": 2.201687738356962,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6919515963231728,
+   "gte_closeness_anomaly": 4.23184603281999,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3251,9 +3363,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3002,
-   "gte_anomaly_score": 1.7310431026407953,
-   "gte_closeness_anomaly": 2.2089732310639993,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.68202909734783,
+   "gte_closeness_anomaly": 4.249204306104744,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3262,9 +3374,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3007,
-   "gte_anomaly_score": 1.6982857968951381,
-   "gte_closeness_anomaly": 2.246016415655297,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7065274206728203,
+   "gte_closeness_anomaly": 4.245663967339361,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3273,9 +3385,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3007,
-   "gte_anomaly_score": 1.698197211075998,
-   "gte_closeness_anomaly": 2.2460503372400424,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7064538491347282,
+   "gte_closeness_anomaly": 4.245711607128033,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3284,12 +3396,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.301,
-   "gte_anomaly_score": 1.6924977832906103,
-   "gte_closeness_anomaly": 2.2438696621220524,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6893817811802119,
+   "gte_closeness_anomaly": 4.213799533375033,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this appears to be"
+   "llm_raw": " Yes, this appears to be an extreme event for dst (magnetic declination",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "8d6065fa83da7a3595d226c0464230df9df0b1bc71ac1feb6b010519d532bfd0"
   },
   {
    "time": "geomag_dst_20260927_042443",
@@ -3297,12 +3411,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.301,
-   "gte_anomaly_score": 1.6924977832906103,
-   "gte_closeness_anomaly": 2.2438696621220524,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6893817811802119,
+   "gte_closeness_anomaly": 4.213799533375033,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this appears to be"
+   "llm_raw": " Yes, this appears to be an extreme event for dst (magnetic declination",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "8d6065fa83da7a3595d226c0464230df9df0b1bc71ac1feb6b010519d532bfd0"
   },
   {
    "time": "geomag_dst_20260927_045455",
@@ -3310,9 +3426,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3014,
-   "gte_anomaly_score": 1.656214615383652,
-   "gte_closeness_anomaly": 2.3338738190830512,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.690986971593601,
+   "gte_closeness_anomaly": 4.284694489551981,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3321,9 +3437,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3014,
-   "gte_anomaly_score": 1.6559004668190578,
-   "gte_closeness_anomaly": 2.3344023223720227,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.6910552846599209,
+   "gte_closeness_anomaly": 4.284722715135412,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3332,12 +3448,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3018,
-   "gte_anomaly_score": 1.6202312149962743,
-   "gte_closeness_anomaly": 2.387873889515974,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7073528837205499,
+   "gte_closeness_anomaly": 4.300638000561349,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this appears to be"
+   "llm_raw": " Yes, this appears to be an extreme event for dst (downstream telemetry",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "1dfb5e4b197658be52b69e33d839145313c53829482561216bfb1b320903262b"
   },
   {
    "time": "geomag_dst_20260927_062531",
@@ -3345,12 +3463,14 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3018,
-   "gte_anomaly_score": 1.6205117728455545,
-   "gte_closeness_anomaly": 2.3872880660531335,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7072615796888645,
+   "gte_closeness_anomaly": 4.300478645524915,
+   "pipeline_alert": 0,
    "threshold_alert": 0,
    "llm_alert": 1,
-   "llm_raw": "yes, this appears to be"
+   "llm_raw": " Yes, this appears to be an extreme event for dst (downstream telemetry",
+   "llm_finish_reason": "length",
+   "llm_request_sha256": "7dc39cce0b148629e7759c66a771f9099d53d72e9e03bf611f3133fae31601e1"
   },
   {
    "time": "geomag_dst_20260927_065537",
@@ -3358,9 +3478,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3022,
-   "gte_anomaly_score": 1.5007704533568316,
-   "gte_closeness_anomaly": 2.6779399669423514,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7785188848524133,
+   "gte_closeness_anomaly": 4.594603716047454,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3369,9 +3489,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3022,
-   "gte_anomaly_score": 1.5009950700083188,
-   "gte_closeness_anomaly": 2.677254939052388,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7784300766669959,
+   "gte_closeness_anomaly": 4.594302814117361,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3380,9 +3500,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3025,
-   "gte_anomaly_score": 1.4907938987771585,
-   "gte_closeness_anomaly": 2.6406242809171645,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7804550924898854,
+   "gte_closeness_anomaly": 4.508788419411256,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3391,9 +3511,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3025,
-   "gte_anomaly_score": 1.4904205587693482,
-   "gte_closeness_anomaly": 2.641641742750439,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.7805666800111885,
+   "gte_closeness_anomaly": 4.509201815441491,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3402,9 +3522,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3032,
-   "gte_anomaly_score": 1.4647240443572302,
-   "gte_closeness_anomaly": 2.9863973403023563,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.8713734971109531,
+   "gte_closeness_anomaly": 5.368188261249809,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3413,9 +3533,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3032,
-   "gte_anomaly_score": 1.4650684453341343,
-   "gte_closeness_anomaly": 2.985781686226862,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.8714166592374856,
+   "gte_closeness_anomaly": 5.36838532593818,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3424,9 +3544,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3042,
-   "gte_anomaly_score": 1.4654840200017873,
-   "gte_closeness_anomaly": 3.056641974369505,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.8933772976442031,
+   "gte_closeness_anomaly": 5.623199689274848,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3435,9 +3555,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3042,
-   "gte_anomaly_score": 1.4659029427988395,
-   "gte_closeness_anomaly": 3.056209048005438,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.893431968460292,
+   "gte_closeness_anomaly": 5.623760467852391,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3446,9 +3566,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3054,
-   "gte_anomaly_score": 1.5146865882501828,
-   "gte_closeness_anomaly": 3.257573726303613,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.9476103594145978,
+   "gte_closeness_anomaly": 6.420281078741178,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   },
   {
@@ -3457,9 +3577,9 @@
    "max": 32.0,
    "label": 0,
    "engine_anomaly": 0.3054,
-   "gte_anomaly_score": 1.5146865882501828,
-   "gte_closeness_anomaly": 3.257573726303613,
-   "pipeline_alert": 1,
+   "gte_anomaly_score": 0.9476103594145978,
+   "gte_closeness_anomaly": 6.420281078741178,
+   "pipeline_alert": 0,
    "threshold_alert": 0
   }
  ]

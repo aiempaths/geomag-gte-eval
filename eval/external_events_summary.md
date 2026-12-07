@@ -8,17 +8,17 @@ with no rules. Raw numbers live in external_events_metrics_<source>.json next to
 
 | source | windows (events) | label rule | pipeline F1 (P/R, AUC) | threshold>0.7 F1 | raw LLM F1 |
 |---|---|---|---|---|---|
-| geomag_dst | 300 (180) | SWPC storm criterion: min(Dst) <= -50 nT (G1+) (op=min_le, threshold=-50.0) | **0.787** (P 0.703, R 0.894, AUC 0.5812) | 0.000 | 1.000 |
+| geomag_dst | 300 (180) | SWPC storm criterion: min(Dst) <= -50 nT (G1+) (op=min_le, threshold=-50.0) | **0.922** (P 1.000, R 0.856, AUC 0.9936) | 0.000 | 1.000 |
 
-- Source geomag_dst (dst, nT): tested 300 windows (180 real events by 'SWPC storm criterion: min(Dst) <= -50 nT (G1+)', 120 quiet). pipeline_gte_rule: F1 0.787 (P 0.703, R 0.894), AUC 0.5812 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.9548 | raw_llm_prompt: F1 1.000 (P 1.000, R 1.000).
+- Source geomag_dst (dst, nT): tested 300 windows (180 real events by 'SWPC storm criterion: min(Dst) <= -50 nT (G1+)', 120 quiet). pipeline_gte_rule: F1 0.922 (P 1.000, R 0.856), AUC 0.9936 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.9548 | raw_llm_prompt: F1 1.000 (P 1.000, R 1.000).
 
-| geomag_kp | 128 (8) | SWPC storm criterion: max estimated Kp >= 5 (G1+) (op=max_ge, threshold=5.0) | **0.933** (P 1.000, R 0.875, AUC 1.0) | 0.000 | 0.356 |
+| geomag_kp | 128 (8) | SWPC storm criterion: max estimated Kp >= 5 (G1+) (op=max_ge, threshold=5.0) | **0.350** (P 0.219, R 0.875, AUC 0.9115) | 0.000 | 0.254 |
 
-- Source geomag_kp (estimated_kp, Kp): tested 128 windows (8 real events by 'SWPC storm criterion: max estimated Kp >= 5 (G1+)', 120 quiet). pipeline_gte_rule: F1 0.933 (P 1.000, R 0.875), AUC 1.0 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.8625 | raw_llm_prompt: F1 0.356 (P 0.216, R 1.000).
+- Source geomag_kp (estimated_kp, Kp): tested 128 windows (8 real events by 'SWPC storm criterion: max estimated Kp >= 5 (G1+)', 120 quiet). pipeline_gte_rule: F1 0.350 (P 0.219, R 0.875), AUC 0.9115 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.8625 | raw_llm_prompt: F1 0.254 (P 0.145, R 1.000).
 
-| ndbc | 44 (2) | storm seas: max significant wave height >= 5.0 m on the buoy (op=max_ge, threshold=5.0) | **0.667** (P 1.000, R 0.500, AUC 1.0) | 0.000 | 0.400 |
+| ndbc | 44 (2) | storm seas: max significant wave height >= 5.0 m on the buoy (op=max_ge, threshold=5.0) | **0.667** (P 1.000, R 0.500, AUC 1.0) | 0.000 | 0.333 |
 
-- Source ndbc (wvht, m): tested 44 windows (2 real events by 'storm seas: max significant wave height >= 5.0 m on the buoy', 42 quiet). pipeline_gte_rule: F1 0.667 (P 1.000, R 0.500), AUC 1.0 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.1905 | raw_llm_prompt: F1 0.400 (P 0.333, R 0.500).
+- Source ndbc (wvht, m): tested 44 windows (2 real events by 'storm seas: max significant wave height >= 5.0 m on the buoy', 42 quiet). pipeline_gte_rule: F1 0.667 (P 1.000, R 0.500), AUC 1.0 | threshold_anomaly>0.7: F1 0.000 (P 0.000, R 0.000), AUC 0.1905 | raw_llm_prompt: F1 0.333 (P 0.250, R 0.500), AUC 0.7143.
 
 How to read this: F1 = balance of catching real events vs false alarms (1.0 = perfect).
 P = of the alarms raised, how many were real. R = of the real events, how many we caught.
