@@ -18,9 +18,12 @@ Usage:
   venv\\Scripts\\python.exe eval_external_events.py --source ndbc --label-threshold 5.0 --llm
 """
 import argparse
+import hashlib
 import json
 import os
 import random
+import re
+import time
 from pathlib import Path
 
 import requests
@@ -32,8 +35,15 @@ RAW = VAULT / "raw"
 STATE = VAULT / "state" / "rolling_windows"
 PREDICT = os.getenv("GEOMETRY_API_URL", "http://127.0.0.1:5002/predict")
 GTE = os.getenv("GTE_API_URL", "http://127.0.0.1:5002/gte/score")
-OLLAMA = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434")
-OLLAMA_MODEL = os.getenv("LLM_MODEL_TARGET", "mistral:latest")
+# LLM access aligned with the agentic-trust-middleware dispatcher protocol:
+# OpenAI-compatible /v1/chat/completions + bearer key + retries + request fingerprint.
+LLM_ENDPOINT = os.getenv("LLM_API_ENDPOINT", "http://127.0.0.1:11434/v1/chat/completions")
+LLM_API_KEY = os.getenv("LLM_API_KEY", "")
+LLM_MODEL = os.getenv("LLM_MODEL_TARGET", "mistral:latest")
+LLM_RETRIES = max(0, int(os.getenv("LLM_RETRIES", "2")))
+LLM_RETRY_BACKOFF_S = float(os.getenv("LLM_RETRY_BACKOFF_S", "1.0"))
+LLM_TIMEOUT_S = float(os.getenv("LLM_TIMEOUT_S", "60"))
+LLM_MAX_TOKENS = max(1, int(os.getenv("LLM_MAX_TOKENS", "6")))
 ROUTER_CONFIG = BASE / "holdouts" / "geomag_dst_router_config.json"
 
 SOURCE_DEFAULTS = {
@@ -135,11 +145,13 @@ def prf(tp, fp, fn):
 
 
 def llm_baseline(window, model, unit, key):
+    """Raw-LLM baseline via the OpenAI-compatible endpoint (same wire protocol as the
+    agentic-trust-middleware LLMRequestDispatcher). Prompt, temperature and token cap
+    are unchanged so published baseline numbers stay comparable."""
     vals = ",".join(str(round(v, 2)) for v in window)
     body = json.dumps({
         "model": model,
         "stream": False,
-        "options": {"temperature": 0.0, "num_predict": 6},
         "messages": [
             {"role": "system", "content": "You are a telemetry analyst. Answer ONLY 'yes' or 'no'."},
             {"role": "user", "content": (
@@ -147,11 +159,29 @@ def llm_baseline(window, model, unit, key):
                 f"[{vals}]. Is this an extreme event for {key}? yes/no"
             )},
         ],
+        "temperature": 0.0,
+        "max_tokens": LLM_MAX_TOKENS,
     }).encode()
-    with requests.post(f"{OLLAMA}/api/chat", data=body, headers={"Content-Type": "application/json"}, timeout=60) as resp:
-        payload = resp.json()
-    answer = ((payload.get("message") or {}).get("content") or "").strip().lower()
-    return (1 if answer.startswith("yes") else 0), answer
+    headers = {"Content-Type": "application/json"}
+    if LLM_API_KEY:
+        headers["Authorization"] = f"Bearer {LLM_API_KEY}"
+    fingerprint = hashlib.sha256(body).hexdigest()
+    last_error = None
+    for attempt in range(1, LLM_RETRIES + 2):
+        try:
+            with requests.post(LLM_ENDPOINT, data=body, headers=headers, timeout=LLM_TIMEOUT_S) as resp:
+                resp.raise_for_status()
+                payload = resp.json()
+            choice = (payload.get("choices") or [{}])[0]
+            content = (choice.get("message") or {}).get("content") or ""
+            print(f"[llm] req_sha256={fingerprint[:16]} finish_reason={choice.get('finish_reason')} attempt={attempt}")
+            answer = content.strip().lower()
+            return (1 if answer.startswith("yes") else 0), content
+        except Exception as err:
+            last_error = err
+            if attempt <= LLM_RETRIES:
+                time.sleep(LLM_RETRY_BACKOFF_S * (2 ** (attempt - 1)))
+    raise RuntimeError(f"llm baseline failed after {LLM_RETRIES + 1} attempts: {last_error}")
 
 
 def ensure_gte_history(source, rows, label_op, label_threshold, per_side=40):
@@ -256,7 +286,7 @@ def main(argv=None):
         n_quiet = min(len(quiet), args.llm_sample - n_storm)
         sample = storms[:n_storm] + rng.sample(quiet, n_quiet)
         for i, r in enumerate(sample, 1):
-            pred, raw = llm_baseline(r["window"], OLLAMA_MODEL, cfg["unit"], key)
+            pred, raw = llm_baseline(r["window"], LLM_MODEL, cfg["unit"], key)
             r["llm_alert"] = pred
             r["llm_raw"] = raw
             if i % 10 == 0:
