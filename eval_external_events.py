@@ -227,6 +227,8 @@ def main(argv=None):
     ap.add_argument("--threshold", type=float, default=0.7)
     ap.add_argument("--llm", action="store_true")
     ap.add_argument("--llm-sample", type=int, default=60)
+    ap.add_argument("--router-config", type=Path, default=None,
+                    help="override router config; default: holdouts/<source>_router_config.json if present, else the geomag_dst default")
     ap.add_argument("--out", type=Path, default=None)
     args = ap.parse_args(argv)
 
@@ -238,9 +240,17 @@ def main(argv=None):
     every = args.sample_every if args.sample_every is not None else cfg["sample_every"]
     out = args.out or BASE / "eval" / f"external_events_metrics_{args.source}.json"
 
-    router = json.loads(ROUTER_CONFIG.read_text(encoding="utf-8"))
+    # Per-source router config when available (tuned train-only for that source);
+    # clean fallback to the default (geomag_dst) config if the source has none.
+    router_path = args.router_config
+    if router_path is None:
+        candidate = BASE / "holdouts" / f"{args.source}_router_config.json"
+        router_path = candidate if candidate.exists() else ROUTER_CONFIG
+    router = json.loads(Path(router_path).read_text(encoding="utf-8"))
     alert_ratio = float(router["alert_ratio"])
     closeness_max = float(router["anomaly_closeness_max"])
+    print(f"[eval] router config: {Path(router_path).name} (source={router.get('source')}, "
+          f"alert_ratio={alert_ratio}, anomaly_closeness_max={closeness_max})")
 
     raw_dir = args.raw_dir or RAW / args.source
     if mode == "file":
