@@ -28,9 +28,8 @@ RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 SOURCES = ("geomag_dst", "geomag_kp")
 EXTERNAL_SOURCES = ("geomag_dst", "geomag_kp", "ndbc")
 
-# Shareable, results-only allowlist. Engine internals (core_logic.py, feature_map.py,
-# enhanced_scorer.py, geometry_api.py, cross_talk.py, regime_monitor.py, tune_router.py,
-# evaluate_gte_holdout.py) are private and gitignored — never add them here.
+# Shareable, results-only allowlist. Engine internals are private and gitignored
+# (see .git/info/exclude) — never add them here.
 PUBLISH_PATHS = [
     ".gitignore",
     "README.md",

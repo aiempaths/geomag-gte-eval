@@ -14,12 +14,4 @@ probe_histories/
 unified_pipeline.py
 run_daemon.ps1
 
-# --- private engine internals (never publish; results-only public repo) ---
-core_logic.py
-feature_map.py
-enhanced_scorer.py
-geometry_api.py
-cross_talk.py
-regime_monitor.py
-tune_router.py
-evaluate_gte_holdout.py
+# --- private engine internals are listed in .git/info/exclude (local-only, never published) ---

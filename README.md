@@ -30,8 +30,8 @@ rendered in `results/RESULTS.md`.
   (`holdout_sha256`) and tuning is train-only (`holdout_used_for_tuning: false`).
   `scripts/publish_results.py` re-verifies the hashes before every publish.
 - **Labels are domain proxy rules, not operator ground truth** (SWPC G1+ criteria, storm-seas
-  criterion). The configs record `labels_confirmed: false`; `tune_router.py --confirmed-labels`
-  is supported for confirmed event lists.
+  criterion). The configs record `labels_confirmed: false`; re-tuning against confirmed
+  event lists is supported in the private checkout.
 - **Split modes are recorded in each holdout file.** Dst uses a temporal last-30% lock.
   Kp uses a seeded stratified split (seed 13) because the temporal tail of the Kp series
   contains no storm events; the Kp holdout AUC (0.781) is therefore a conservative number
@@ -73,7 +73,7 @@ python -m json.tool holdouts/geomag_kp_gte_metrics.json | head
 
 # 3. run the eval clients against your own (private) engine deployment
 pip install -r requirements.txt
-export GEOMETRY_API_URL=http://127.0.0.1:5002/predict GTE_API_URL=http://127.0.0.1:5002/gte/score
+export ENGINE_PREDICT_URL=http://127.0.0.1:5002/predict ENGINE_GTE_URL=http://127.0.0.1:5002/gte/score
 python probe.py
 python eval_external_events.py --source geomag_kp
 ```

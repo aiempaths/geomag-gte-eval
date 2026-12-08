@@ -7,8 +7,7 @@ pipeline's own scores:
   ndbc       : max(wvht) >= 5.0 m        (storm seas on the buoy)
 
 Methods compared on identical windows:
-  1. pipeline : two-sided GTE rule from the tuned router config
-                (anomaly_score >= alert_ratio AND closeness_anomaly <= anomaly_closeness_max)
+  1. pipeline : learned GTE rule from the tuned router config (thresholds live in the config)
   2. threshold: engine /predict anomaly (1 - confidence) > --threshold (default 0.7)
   3. llm      : raw Ollama prompt with just the numbers, no router/rules (--llm)
 
@@ -33,8 +32,8 @@ BASE = Path(__file__).resolve().parent
 VAULT = Path(os.getenv("VAULT_DATA_DIR", BASE.parent / "private_audit_vault" / "data"))
 RAW = VAULT / "raw"
 STATE = VAULT / "state" / "rolling_windows"
-PREDICT = os.getenv("GEOMETRY_API_URL", "http://127.0.0.1:5002/predict")
-GTE = os.getenv("GTE_API_URL", "http://127.0.0.1:5002/gte/score")
+PREDICT = os.getenv("ENGINE_PREDICT_URL", "http://127.0.0.1:5002/predict")
+GTE = os.getenv("ENGINE_GTE_URL", "http://127.0.0.1:5002/gte/score")
 # LLM access aligned with the agentic-trust-middleware dispatcher protocol:
 # OpenAI-compatible /v1/chat/completions + bearer key + retries + request fingerprint.
 LLM_ENDPOINT = os.getenv("LLM_API_ENDPOINT", "http://127.0.0.1:11434/v1/chat/completions")
