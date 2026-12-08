@@ -10,7 +10,7 @@ lines = [
     "What we did: took our own raw historical data (no outside URLs), labeled windows with",
     "standard domain rules (SWPC storm criteria for geomagnetic data, storm-seas wave height",
     "for the ocean buoy), then fed the same windows through three methods: our pipeline's",
-    "two-sided router, a naive fixed threshold (engine anomaly > 0.7), and a raw LLM prompt",
+    "learned trust router, a naive fixed threshold (engine anomaly > 0.7), and a raw LLM prompt",
     "with no rules. Raw numbers live in external_events_metrics_<source>.json next to this file.",
     "",
     "| source | windows (events) | label rule | pipeline F1 (P/R, AUC) | threshold>0.7 F1 | raw LLM F1 |",

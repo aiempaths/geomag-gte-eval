@@ -1,4 +1,4 @@
-# RESULTS — geomagnetic GTE (geometric trust engine)
+# RESULTS — geomagnetic GTE (trust engine)
 
 Rendered by `scripts/publish_results.py`. The file is deterministic: the git commit
 history records when each result set was published, so no timestamp is embedded here

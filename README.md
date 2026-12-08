@@ -1,18 +1,15 @@
 # geomag-gte-eval
 
-Locked-holdout evaluation results for a **geomagnetic GTE (Geometric Trust Engine)** — a
-deterministic, training-free anomaly router that reads where a multi-sensor window sits
-relative to the system's own history.
+Locked-holdout evaluation results for a **geomagnetic GTE (trust engine)** — a deterministic,
+training-free engine that reads where a multi-sensor window sits relative to the system's
+own labeled history, and returns **closeness and agreement as a trust signal**.
 
-**What it is:** a local Flask API (`geometry_api.py`) plus a two-sided scorer
-(`enhanced_scorer.py`). Each sliding window is fingerprinted into a scale-free geometric
-vector (`feature_map.py`), whitened (Ledoit-Wolf Mahalanobis / z-score), and compared
-against **normal vs anomaly history** with k-NN. Verdicts: `trust` / `route_to_human` /
-`alert` (auto-alert is currently disabled — `allow_alert: false` — so the system escalates
-to a human rather than acting on its own, by design).
+**What it is:** a local trust router. Given a sliding window of sensor readings, it answers
+"does this look like the periods we labeled anomalous, or like normal?" Verdicts:
+`trust` / `route_to_human` / `alert` (auto-alert is currently disabled — `allow_alert: false` —
+so the system escalates to a human rather than acting on its own, by design).
 
-**What it is not:** a forecast. It answers "does this window look like the periods we labeled
-anomalous, or like normal?" — a trust signal, not a prediction.
+**What it is not:** a forecast. It is a trust signal, not a prediction.
 
 ## Headline results
 
@@ -20,9 +17,9 @@ anomalous, or like normal?" — a trust signal, not a prediction.
 |---|---|---|---|
 | Dst locked holdout (temporal, SHA-256 locked, train-only tuning) | 34 (6) | min Dst < −30 nT proxy | **F1 1.0, ROC-AUC 1.0, PR-AUC 1.0** (train best F1 0.938, P 0.95 / R 0.927) |
 | Kp locked holdout (stratified, seed 13, SHA-256 locked) | 373 (21) | max Kp ≥ 4 proxy | ROC-AUC 0.781, PR-AUC 0.456, best F1 0.467 (train best F1 0.701) |
-| Kp external events | 128 (8) | SWPC G1+: max estimated Kp ≥ 5 | **F1 0.933, P 1.000, R 0.875, AUC 1.0** — vs fixed threshold F1 0.000 (never fired) and raw LLM F1 0.356 |
-| Dst external events | 300 (180) | SWPC G1+: min Dst ≤ −50 nT | **F1 0.787, P 0.703, R 0.894** — vs fixed threshold F1 0.000 |
-| NDBC buoy external events | 44 (2) | storm seas: max wvht ≥ 5 m | **F1 0.667, P 1.000, R 0.500, AUC 1.0** — vs threshold 0.000, raw LLM 0.400 |
+| Kp external events | 128 (8) | SWPC G1+: max estimated Kp ≥ 5 | **F1 0.353, P 0.231, R 0.750, AUC 0.975** — vs fixed threshold F1 0.000 (never fired) and raw LLM F1 0.254 |
+| Dst external events | 300 (180) | SWPC G1+: min Dst ≤ −50 nT | **F1 0.793, P 0.706, R 0.906, AUC 0.641** — vs fixed threshold F1 0.000 (raw-LLM column omitted: circular, see caveats) |
+| NDBC buoy external events | 44 (2) | storm seas: max wvht ≥ 5 m | **F1 0.667, P 1.000, R 0.500, AUC 1.0** — vs threshold 0.000, raw LLM 0.333 (self-seeded reference — self-consistency only) |
 
 Full numbers: `holdouts/*_gte_metrics*.json`, `eval/external_events_metrics_*.json`,
 rendered in `results/RESULTS.md`.
@@ -46,8 +43,8 @@ rendered in `results/RESULTS.md`.
 ## Repo layout
 
 This is a **results-only public repo**: evaluation artifacts, locked holdouts, and the
-HTTP eval clients. The engine internals (the core probe, feature extractor, scorer, and
-API server) are **private by policy** and are gitignored — they are not in this repo.
+HTTP eval clients. The engine implementation is **private by policy** and gitignored —
+it is not in this repo, and this README deliberately does not describe its internals.
 
 ```
 build_holdout.py       build locked Dst holdout from raw series (VAULT_DATA_DIR)
@@ -95,9 +92,7 @@ venv\Scripts\python.exe scripts\publish_results.py --no-push  # regenerate only
 Run from the **private** checkout. The script verifies holdout SHA-256 locks, reruns the
 locked-holdout evaluations, renders `results/RESULTS.md`, and commits/pushes only the
 results-only allowlist in `PUBLISH_PATHS`. Private data (raw vault, logs, probe histories)
-**and the private engine internals** (`core_logic.py`, `feature_map.py`, `enhanced_scorer.py`,
-`geometry_api.py`, `cross_talk.py`, `regime_monitor.py`, `tune_router.py`,
-`evaluate_gte_holdout.py`) are excluded via `.gitignore` and never leave the machine.
+**and all private engine internals** are excluded via `.gitignore` and never leave the machine.
 
 ## Caveats
 
@@ -105,8 +100,7 @@ results-only allowlist in `PUBLISH_PATHS`. Private data (raw vault, logs, probe 
 - The API binds to localhost only, with no auth/TLS — deployment hardening is required before
   any non-local use.
 - `/predict`'s binary output is near-always 0 because the seeded probe history is ~0.1%
-  positive; the operational signal is confidence + `regime_shift`, and the GTE two-sided
-  router.
+  positive; the operational signal is confidence + `regime_shift`, and the GTE trust router.
 
 ## License
 
