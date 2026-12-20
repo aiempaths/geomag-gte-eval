@@ -1,0 +1,12 @@
+# Reproduce the public eval clients without the private engine:
+#   docker compose up        # starts the mock engine on 127.0.0.1:5002
+#   python probe.py          # then run the clients as usual
+services:
+  mock-engine:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -c "pip install --quiet flask && python mock_engine.py"
+    ports:
+      - "127.0.0.1:5002:5002"

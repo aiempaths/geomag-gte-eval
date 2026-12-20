@@ -36,6 +36,8 @@ PUBLISH_PATHS = [
     "LICENSE",
     "requirements.txt",
     "probe.py",
+    "mock_engine.py",
+    "docker-compose.yml",
     "build_holdout.py",
     "build_holdout_kp.py",
     "seed_gte_history.py",

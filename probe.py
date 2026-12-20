@@ -1,5 +1,7 @@
+import os
+
 import requests, numpy as np
-URL = "http://localhost:5002/predict"
+URL = os.getenv("ENGINE_PREDICT_URL", "http://localhost:5002/predict")
 rng = np.random.default_rng(0)
 
 def call(w, k=20):

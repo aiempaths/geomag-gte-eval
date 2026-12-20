@@ -78,6 +78,15 @@ python probe.py
 python eval_external_events.py --source geomag_kp
 ```
 
+No engine? Smoke-test the clients against the bundled **mock engine** (deterministic,
+public contract only — no real scoring):
+
+```bash
+python mock_engine.py        # serves 127.0.0.1:5002 with the same response shapes
+# or: docker compose up      # same thing in a container
+python probe.py              # works against the mock out of the box
+```
+
 End-to-end reproduction (rebuild holdouts, re-tune, re-evaluate) requires the private
 engine checkout and raw data (`VAULT_DATA_DIR`); `scripts/publish_results.py` runs there
 and only pushes the artifacts listed above.
